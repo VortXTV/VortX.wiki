@@ -6,14 +6,14 @@ Stremio stopped updating its Apple builds after February 2026 and quietly pulled
 
 ## Start here
 
-- **[Installing](Installing)** — sideload the IPA on Apple TV, iPhone, or iPad.
-- **[Building from Source](Building-from-Source)** — build the unsigned IPAs yourself.
-- **[Roadmap](Roadmap)** — what is shipped and what is next.
-- **[FAQ](FAQ)** — unsigned builds, privacy, the bundled server, and more.
+- **[Installing](Installing)**: sideload the IPA on Apple TV, iPhone, or iPad.
+- **[Building from Source](Building-from-Source)**: build the unsigned IPAs yourself.
+- **[Roadmap](Roadmap)**: what is shipped and what is next.
+- **[FAQ](FAQ)**: unsigned builds, privacy, the bundled server, and more.
 
 ## What you get
 
-**Apple TV** is a fully native SwiftUI app running on `stremio-core`, the same Rust engine the official apps use, compiled straight in. Because the real engine does the work, your catalogs, library, and Continue Watching come out right. It plays in a native libmpv player (MPVKit) with a seekable scrubber, hold-to-seek, audio and subtitle track selection with sync, aspect modes, subtitle styling, and resume.
+**Apple TV** is a fully native SwiftUI app running on `stremio-core`, the same Rust engine the official apps use, compiled straight in. Because the real engine does the work, your catalogs, library, and Continue Watching come out right. It plays in a native libmpv player (MPVKit), so TrueHD and Atmos, DTS-HD MA, HDR, and Dolby Vision actually play. As of 0.2.0 it skips intros and credits (crowd-sourced timestamps merged with chapter markers), ranks every source and plays the best one with a single press, draws movie and episode pages full-bleed, and ships eight accent themes plus a true-black OLED mode. The player has a seekable scrubber with hold-to-seek, smart audio and subtitle selection with sync, aspect modes, subtitle styling, auto-recovery on stream hiccups, an in-player source switcher, and resume.
 
 **iPhone and iPad** host Stremio's live web interface and play the stream in the same native libmpv player, with a hand-off to Infuse or VLC. A native client on the engine is in progress.
 
