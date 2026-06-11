@@ -1,22 +1,64 @@
-# StremioX
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mamaclapper/StremioX/main/docs/logo-dark.png" width="460" alt="StremioX">
+</p>
 
-An independent, updated Stremio client for Apple devices: a fully native Apple TV app built on `stremio-core`, plus iPhone and iPad.
+<p align="center">
+  <b>Stremio for iPhone, iPad, and Apple TV.</b><br>
+  An independent, actively updated client, with a fully native Apple TV app built on stremio-core.
+</p>
 
-Stremio stopped updating its Apple builds after February 2026 and quietly pulled the download links, while the Android, Windows, and web apps kept moving. StremioX exists to close that gap. It is not affiliated with Stremio, and it takes nothing away from their apps. You sign in with your own account and bring your own add-ons.
+<p align="center">
+  <a href="https://github.com/mamaclapper/StremioX/releases/latest"><img src="https://img.shields.io/github/v/release/mamaclapper/StremioX?label=latest&color=4c8dff" alt="Latest release"></a>
+  <a href="https://github.com/mamaclapper/StremioX/releases/latest"><img src="https://img.shields.io/github/downloads/mamaclapper/StremioX/total?color=4c8dff" alt="Downloads"></a>
+  <a href="https://github.com/mamaclapper/StremioX/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mamaclapper/StremioX?color=4c8dff" alt="License"></a>
+  <img src="https://img.shields.io/badge/platforms-tvOS%20%C2%B7%20iOS%20%C2%B7%20iPadOS-4c8dff" alt="Platforms">
+</p>
 
-## Start here
+---
 
-- **[Installing](Installing)**: sideload the IPA on Apple TV, iPhone, or iPad.
-- **[Building from Source](Building-from-Source)**: build the unsigned IPAs yourself.
-- **[Roadmap](Roadmap)**: what is shipped and what is next.
-- **[FAQ](FAQ)**: unsigned builds, privacy, the bundled server, and more.
+Apple pulled Stremio from the App Store. The official answer was sideloadable IPAs, but on **Apple TV** the only option is "Stremio Lite," which is deliberately feature limited. StremioX closes that gap: a fully native Apple TV client on the same Rust engine the official apps use, with an iPhone and iPad build alongside it.
 
-## What you get
+It is not a replacement for the official apps, it is not affiliated with anyone, and it bundles no content and no add-ons. You sign in with your own account and bring your own add-ons.
 
-**Apple TV** is a fully native SwiftUI app running on `stremio-core`, the same Rust engine the official apps use, compiled straight in. Because the real engine does the work, your catalogs, library, and Continue Watching come out right. It plays in a native libmpv player (MPVKit), so TrueHD and Atmos, DTS-HD MA, HDR, and Dolby Vision actually play. As of 0.2.6 it skips intros, recaps, and credits (crowd-sourced timestamps merged with chapter markers), ranks every source from every add-on and plays the best one with a single press (the Watch button waits until your add-ons finish answering), preloads the next episode in the background so auto-play starts instantly on the best link, offers a two-level quality picker (tier, then Dolby Vision / DTS-HD / BluRay / Atmos flavors), puts the focused title's full artwork and details behind Home, Discover, and Library, draws movie and episode pages full-bleed, ships eight accent themes plus a true-black OLED mode, and has profiles: a Who's watching picker, per-profile themes, an optional PIN, and per-profile Stremio accounts. The player has a seekable scrubber with hold-to-seek, smart audio and subtitle selection with sync, aspect modes, subtitle styling, auto-recovery on stream hiccups, an in-player source switcher, and resume; leaving it returns to the exact page playback started from.
+## Jump to
 
-**iPhone and iPad** host Stremio's live web interface and play the stream in the same native libmpv player, with a hand-off to Infuse or VLC. A native client on the engine is in progress.
+| | |
+|---|---|
+| 📥 **[Installing](Installing)** | Sideload on Apple TV, iPhone, or iPad |
+| ✨ **[Features](Features)** | Everything the app does, with screenshots |
+| 🧩 **[Full vs Direct](Full-vs-Direct)** | Which Apple TV build to pick |
+| 🛠 **[Building from Source](Building-from-Source)** | Build the IPAs yourself |
+| ❓ **[FAQ](FAQ)** | Unsigned builds, privacy, the server |
+| 🩺 **[Troubleshooting](Troubleshooting)** | When something is not working |
+| 🗺 **[Roadmap](Roadmap)** | Shipped, and what is next |
+
+## A look at it
+
+The home screen, with your real Continue Watching and every catalog from your add-ons. Whichever title you focus fills the screen with its artwork, and the focused card carries a soft glow in your accent color.
+
+![Home](https://raw.githubusercontent.com/mamaclapper/StremioX/main/docs/screenshots/home.png)
+
+Full-bleed movie and series pages, with Watch Now ranking every source as your add-ons answer.
+
+![Streams](https://raw.githubusercontent.com/mamaclapper/StremioX/main/docs/screenshots/streams.png)
+
+A native libmpv player with real HDR and Dolby Vision output, skip intro and credits, stall recovery, and a stream link you can send to your phone as a QR code.
+
+![Player](https://raw.githubusercontent.com/mamaclapper/StremioX/main/docs/screenshots/player.png)
+
+More screens are on the **[Features](Features)** page.
+
+## The short version of what you get
+
+- **Native on the real engine.** No WebKit on tvOS, so the Apple TV app is fully native SwiftUI on stremio-core compiled straight in. Your catalogs, library, and Continue Watching come out right because the real engine builds them.
+- **The codecs actually work.** TrueHD and Atmos, DTS-HD MA, EAC3, 4K, HDR, and Dolby Vision all play through libmpv, with real HDR and Dolby Vision output to your TV.
+- **Sources ranked for you.** Watch Now ranks every source from every add-on and plays the best with one press, with a two-level quality picker and a full labeled list one button away.
+- **Torrents and debrid.** The Full build streams torrents through an embedded server; debrid and direct links play on both builds.
+- **Free profiles.** A "Who's watching?" picker, per-profile themes and history, an optional PIN, and optionally a separate account per profile.
+- **Seamless binge.** The next episode is fetched, ranked, and warmed up before the credits, locked to the same release group so quality never jumps mid-season.
+
+The complete list is on **[Features](Features)**.
 
 ## Not affiliated
 
-An independent community project, not affiliated with or endorsed by Stremio, Anthropic, or Apple. All names and trademarks belong to their owners.
+An independent community project, not affiliated with or endorsed by Stremio, Anthropic, or Apple. All names and trademarks belong to their owners. What you watch, and whether it is legal where you live, is on you.
