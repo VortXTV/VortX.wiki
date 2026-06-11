@@ -7,7 +7,7 @@
 **Get started**
 - [Installing](Installing)
 - [Updating](Installing#updating)
-- [Full vs Direct](Full-vs-Direct)
+- [Full vs Lite](Full-vs-Lite)
 
 **Reference**
 - [Features](Features)

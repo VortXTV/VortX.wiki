@@ -12,17 +12,17 @@ The Apple TV app talks to the official account API (api.strem.io) to sign in and
 
 No. You sign in with your own account and bring your own add-ons. What you watch, and whether it is legal where you live, is on you.
 
-### Which Apple TV build do I want, Full or Direct?
+### Which Apple TV build do I want, Full or Lite?
 
-Full if you want torrents. Direct if you only use debrid or direct links and would rather the torrent engine not be present at all. Full chevron also has a Direct Links Only switch that does the same thing without reinstalling. Full comparison on **[Full vs Direct](Full-vs-Direct)**.
+Full if you want torrents. Lite if you only use debrid or direct links and would rather the torrent engine not be present at all. The Full build also has a Direct Links Only switch that does the same thing without reinstalling. Full comparison on **[Full vs Lite](Full-vs-Lite)**.
 
 ### Do I need a VPN for torrents?
 
-When you play a torrent your device joins a swarm and your IP is visible to others in it, so many people use a VPN. Debrid and direct links are ordinary HTTPS and carry none of that exposure. If you only ever stream through debrid, the Direct build (or Direct Links Only) removes torrents entirely.
+When you play a torrent your device joins a swarm and your IP is visible to others in it, so many people use a VPN. Debrid and direct links are ordinary HTTPS and carry none of that exposure. If you only ever stream through debrid, the Lite build (or Direct Links Only) removes torrents entirely.
 
 ### Why is `server.js` bundled?
 
-The Full IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and StremioX claims no rights to it. The Direct build omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
+The Full IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and StremioX claims no rights to it. The Lite build omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
 
 ### Do my profiles and history sync across devices?
 

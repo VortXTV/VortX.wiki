@@ -26,7 +26,7 @@ It is not a replacement for the official apps, it is not affiliated with anyone,
 |---|---|
 | 📥 **[Installing](Installing)** | Sideload on Apple TV, iPhone, or iPad |
 | ✨ **[Features](Features)** | Everything the app does, with screenshots |
-| 🧩 **[Full vs Direct](Full-vs-Direct)** | Which Apple TV build to pick |
+| 🧩 **[Full vs Lite](Full-vs-Lite)** | Which Apple TV build to pick |
 | 🛠 **[Building from Source](Building-from-Source)** | Build the IPAs yourself |
 | ❓ **[FAQ](FAQ)** | Unsigned builds, privacy, the server |
 | 🩺 **[Troubleshooting](Troubleshooting)** | When something is not working |

@@ -4,7 +4,7 @@ The builds are attached to the **[latest release](https://github.com/mamaclapper
 
 Grab the IPA you need:
 
-- **Apple TV:** choose the **Full** build (`StremioX-tvOS-x.y.z.ipa`, torrents included) or the smaller **Direct** build (`StremioX-tvOS-direct-x.y.z.ipa`, debrid and direct links only). See **[Full vs Direct](Full-vs-Direct)**.
+- **Apple TV:** choose the **Full** build (`StremioX-tvOS-x.y.z.ipa`, torrents included) or the smaller **Lite** build (`StremioX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[Full vs Lite](Full-vs-Lite)**.
 - **iPhone and iPad:** the single iOS IPA covers both.
 
 ## The trade-off to understand first
@@ -59,6 +59,6 @@ Install the new version's IPA over the old one with the **same method and the sa
 
 > **Heads up:** some signing services and sideload flows cache by version. If a new build does not seem to take, delete the app first and reinstall, then confirm the version shown in Settings.
 
-If you switch signing identities, iOS treats it as a different app and you start fresh. You can move between the Full and Direct builds the same way.
+If you switch signing identities, iOS treats it as a different app and you start fresh. You can move between the Full and Lite builds the same way.
 
 Something not working? See **[Troubleshooting](Troubleshooting)**.

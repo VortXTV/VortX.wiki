@@ -70,7 +70,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 ![Settings](https://raw.githubusercontent.com/mamaclapper/StremioX/main/docs/screenshots/settings.png)
 
 - **Eight accent themes** plus a true-black OLED mode; the whole app, including the focused tab, repaints live when you switch.
-- **Direct Links Only** toggle to hide torrents and keep the engine off (the [Direct build](Full-vs-Direct) makes this permanent).
+- **Direct Links Only** toggle to hide torrents and keep the engine off (the [Lite build](Full-vs-Lite) makes this permanent).
 - A **one-press Restart** in Settings, since Apple TV has no force quit, to bring the embedded server back if it ever needs it.
 - An **in-app update notice** that checks for new releases.
 - A branded launch splash that honors Reduce Motion, a screen that stays awake during playback and sleeps when paused, and the option to point at your own streaming server.

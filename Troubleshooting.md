@@ -15,7 +15,7 @@ A free Apple ID signs for 7 days. Re-sign with the same method and Apple ID and 
 
 ### The streaming server shows offline, or torrents will not play at all
 
-Apple TV has no force quit, so use the **Restart** button in Settings to bring the embedded server back. If you are on the **Direct** build, or have **Direct Links Only** turned on, torrents are disabled by design, that is expected. Debrid and direct links do not need the server.
+Apple TV has no force quit, so use the **Restart** button in Settings to bring the embedded server back. If you are on the **Lite** build, or have **Direct Links Only** turned on, torrents are disabled by design, that is expected. Debrid and direct links do not need the server.
 
 ### HDR or Dolby Vision content looks washed out, or the TV badge never appears
 
