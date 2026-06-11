@@ -14,6 +14,7 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Roadmap](Roadmap)
+- [Changelog](Changelog)
 - [Building from Source](Building-from-Source)
 
 ---
