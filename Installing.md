@@ -1,6 +1,8 @@
-# Installing
+# Installing on iPhone, iPad, and Apple TV
 
-The builds are attached to the **[latest release](https://github.com/mamaclapper/StremioX/releases/latest)**. They are unsigned because this is a third-party client distributed outside the App Store, so you re-sign them yourself with one of the methods below. None require a jailbreak.
+> **On a Mac?** It installs differently (a `.dmg`, with no re-signing or expiry). See **[Install on Mac](Install-on-Mac)**.
+
+The IPAs are attached to the **[latest release](https://github.com/mamaclapper/StremioX/releases/latest)**. They are unsigned because StremioX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/mamaclapper/StremioX) and built by a public [GitHub Actions workflow](https://github.com/mamaclapper/StremioX/tree/main/.github/workflows).
 
 Grab the IPA you need:
 

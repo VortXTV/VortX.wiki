@@ -5,7 +5,8 @@
 **[Home](Home)**
 
 **Get started**
-- [Installing](Installing)
+- [Install on Mac](Install-on-Mac)
+- [Install on iPhone, iPad, Apple TV](Installing)
 - [Updating](Installing#updating)
 - [Full vs Lite](Full-vs-Lite)
 
