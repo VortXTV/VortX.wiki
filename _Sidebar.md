@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/vortx-banner.svg" width="560" alt="VortX">
+  <img src="https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/vortx-banner.svg" width="560" alt="VortX">
 </p>
 
 **[Home](Home)**
