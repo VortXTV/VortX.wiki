@@ -27,7 +27,7 @@ A few displays mishandle Dolby Vision Profile 7. Open the player's Playback pane
 
 ### The official Stremio app shows "Serialization error: state.watched"
 
-An early StremioX build (0.2.7 to 0.2.9 build 30) briefly tried to sync profiles through the account's library storage, which could trip this in the official apps. Current builds scrub those documents from the account automatically on launch, which fixes the official apps too. Open this version of StremioX once, then give the official app a minute to resync.
+An early VortX build (0.2.7 to 0.2.9 build 30) briefly tried to sync profiles through the account's library storage, which could trip this in the official apps. Current builds scrub those documents from the account automatically on launch, which fixes the official apps too. Open this version of VortX once, then give the official app a minute to resync.
 
 ### Playback is choppy or stalls on 4K
 
@@ -35,4 +35,4 @@ The player keeps a read-ahead buffer sized to what the Apple TV can hold, and re
 
 ### Still stuck?
 
-Open an issue on [GitHub](https://github.com/mamaclapper/StremioX/issues) with your device, the build version from Settings, and what you were doing.
+Open an issue on [GitHub](https://github.com/mamaclapper/VortX/issues) with your device, the build version from Settings, and what you were doing.

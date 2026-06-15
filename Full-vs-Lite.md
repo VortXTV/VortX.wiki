@@ -2,9 +2,9 @@
 
 The Apple TV release ships in two flavors. Pick one. They are the same app otherwise, and your account, profiles, and settings are identical between them. You can move between them any time by installing the other IPA over the top.
 
-| | **StremioX (Full)** | **StremioX Lite** |
+| | **VortX (Full)** | **VortX Lite** |
 |---|---|---|
-| File | `StremioX-tvOS-x.y.z.ipa` (~48 MB) | `StremioX-tvOS-lite-x.y.z.ipa` (~31 MB) |
+| File | `VortX-tvOS-x.y.z.ipa` (~48 MB) | `VortX-tvOS-lite-x.y.z.ipa` (~31 MB) |
 | Torrents and magnets | Yes, via the embedded streaming server | No, cannot play them at all |
 | Embedded streaming server | Bundled and running | Not bundled |
 | Direct and debrid links (Real-Debrid, TorBox, Premiumize, usenet resolved to http) | Yes | Yes |

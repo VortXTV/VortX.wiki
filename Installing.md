@@ -2,11 +2,11 @@
 
 > **On a Mac?** It installs differently (a `.dmg`, with no re-signing or expiry). See **[Install on Mac](Install-on-Mac)**.
 
-The IPAs are attached to the **[latest release](https://github.com/mamaclapper/StremioX/releases/latest)**. They are unsigned because StremioX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/mamaclapper/StremioX) and built by a public [GitHub Actions workflow](https://github.com/mamaclapper/StremioX/tree/main/.github/workflows).
+The IPAs are attached to the **[latest release](https://github.com/mamaclapper/VortX/releases/latest)**. They are unsigned because VortX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/mamaclapper/VortX) and built by a public [GitHub Actions workflow](https://github.com/mamaclapper/VortX/tree/main/.github/workflows).
 
 Grab the IPA you need:
 
-- **Apple TV:** choose the **Full** build (`StremioX-tvOS-x.y.z.ipa`, torrents included) or the smaller **Lite** build (`StremioX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[Full vs Lite](Full-vs-Lite)**.
+- **Apple TV:** choose the **Full** build (`VortX-tvOS-x.y.z.ipa`, torrents included) or the smaller **Lite** build (`VortX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[Full vs Lite](Full-vs-Lite)**.
 - **iPhone and iPad:** the single iOS IPA covers both.
 
 ## The trade-off to understand first
@@ -25,7 +25,7 @@ Re-signing never loses your settings or sign-in; only the signature expires.
 
 1. Go to [signulous.com](https://www.signulous.com), buy a device registration, and follow their steps to register your iPhone, iPad, or Apple TV (for Apple TV they walk you through finding its UDID).
 2. Wait for the registration to process (usually under an hour).
-3. Open their upload page, upload the StremioX IPA, and it appears in your library.
+3. Open their upload page, upload the VortX IPA, and it appears in your library.
 4. On the device, open the install link they give you and install. On Apple TV this happens over the browser flow they provide.
 5. Signed for a year. When a new version ships, upload the new IPA and install over the top.
 

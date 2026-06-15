@@ -1,6 +1,6 @@
 # Changelog
 
-The full release-by-release history is in [CHANGELOG.md](https://github.com/mamaclapper/StremioX/blob/main/CHANGELOG.md), and every build is on the [releases page](https://github.com/mamaclapper/StremioX/releases). Recent highlights:
+The full release-by-release history is in [CHANGELOG.md](https://github.com/mamaclapper/VortX/blob/main/CHANGELOG.md), and every build is on the [releases page](https://github.com/mamaclapper/VortX/releases). Recent highlights:
 
 ## 0.2.44
 - Torrents no longer take the streaming server down: the player read-ahead is now sized to the source, so a torrent stops growing in memory until the app is killed.
@@ -15,4 +15,4 @@ The full release-by-release history is in [CHANGELOG.md](https://github.com/mama
 ## 0.2.41
 - Add to Library and Watch Later, a stream-link QR code, a richer source list, and an HDR compatibility toggle. Add-on torrents now find peers over TCP and TLS trackers.
 
-See the [full changelog](https://github.com/mamaclapper/StremioX/blob/main/CHANGELOG.md) for everything, and [Roadmap](Roadmap) for what is next.
+See the [full changelog](https://github.com/mamaclapper/VortX/blob/main/CHANGELOG.md) for everything, and [Roadmap](Roadmap) for what is next.

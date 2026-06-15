@@ -22,11 +22,11 @@ When you play a torrent your device joins a swarm and your IP is visible to othe
 
 ### Why is `server.js` bundled?
 
-The Full IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and StremioX claims no rights to it. The Lite build omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
+The Full IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and VortX claims no rights to it. The Lite build omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
 
 ### Do my profiles and history sync across devices?
 
-Not yet. The profile roster and each profile's watch history live on the device for now. Cross-device sync returns once StremioX has its own sync channel (on the [Roadmap](Roadmap)). Your account library and Continue Watching still sync through the official API as usual.
+Not yet. The profile roster and each profile's watch history live on the device for now. Cross-device sync returns once VortX has its own sync channel (on the [Roadmap](Roadmap)). Your account library and Continue Watching still sync through the official API as usual.
 
 ### How do I get real HDR and Dolby Vision?
 

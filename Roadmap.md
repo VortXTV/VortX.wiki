@@ -1,12 +1,12 @@
 # Roadmap
 
-Where StremioX is headed, in the order we'll build it. No fixed dates; it ships when it's good.
+Where VortX is headed, in the order we'll build it. No fixed dates; it ships when it's good.
 
 The engine and add-on protocol already work, so the focus is everything around them: the best player and interface we can build, first on Apple TV and then across the rest of our devices. The aim is an all-in-one media hub, done one solid piece at a time. Along the way, everything Stremio moved behind its paid tier (profiles with a PIN, skip intro and outro, catalog management, keyword stream filtering, enriched metadata, a download manager, live subtitle sync) ships here free, with our own implementations that depend on nobody's gated backend.
 
 ## Have an idea?
 
-Feature requests and bug reports are welcome, and they shape this list. Start a [GitHub Discussion](https://github.com/mamaclapper/StremioX/discussions) to suggest a feature or think one through, or [open an issue](https://github.com/mamaclapper/StremioX/issues) for a bug. Every released change is tracked in [Changelog](Changelog).
+Feature requests and bug reports are welcome, and they shape this list. Start a [GitHub Discussion](https://github.com/mamaclapper/VortX/discussions) to suggest a feature or think one through, or [open an issue](https://github.com/mamaclapper/VortX/issues) for a bug. Every released change is tracked in [Changelog](Changelog).
 
 ## The version path
 
