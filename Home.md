@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Stremio for iPhone, iPad, and Apple TV.</b><br>
-  An independent, actively updated client, with a fully native Apple TV app built on stremio-core.
+  <strong>Everything. VortXed.</strong><br>
+  Video, Audio, Live TV. Native on every screen.
 </p>
 
 <p align="center">
