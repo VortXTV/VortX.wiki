@@ -6,7 +6,7 @@ The engine and add-on protocol already work, so the focus is everything around t
 
 ## Have an idea?
 
-Feature requests and bug reports are welcome, and they shape this list. Start a [GitHub Discussion](https://github.com/mamaclapper/VortX/discussions) to suggest a feature or think one through, or [open an issue](https://github.com/mamaclapper/VortX/issues) for a bug. Every released change is tracked in [Changelog](Changelog).
+Feature requests and bug reports are welcome, and they shape this list. Start a [GitHub Discussion](https://github.com/VortXTV/VortX/discussions) to suggest a feature or think one through, or [open an issue](https://github.com/VortXTV/VortX/issues) for a bug. Every released change is tracked in [Changelog](Changelog).
 
 ## The version path
 

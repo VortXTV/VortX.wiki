@@ -2,7 +2,7 @@
 
 > **On a Mac?** It installs differently (a `.dmg`, with no re-signing or expiry). See **[Install on Mac](Install-on-Mac)**.
 
-The IPAs are attached to the **[latest release](https://github.com/mamaclapper/VortX/releases/latest)**. They are unsigned because VortX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/mamaclapper/VortX) and built by a public [GitHub Actions workflow](https://github.com/mamaclapper/VortX/tree/main/.github/workflows).
+The IPAs are attached to the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. They are unsigned because VortX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/VortXTV/VortX) and built by a public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows).
 
 Grab the IPA you need:
 

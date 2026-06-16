@@ -35,4 +35,4 @@ The player keeps a read-ahead buffer sized to what the Apple TV can hold, and re
 
 ### Still stuck?
 
-Open an issue on [GitHub](https://github.com/mamaclapper/VortX/issues) with your device, the build version from Settings, and what you were doing.
+Open an issue on [GitHub](https://github.com/VortXTV/VortX/issues) with your device, the build version from Settings, and what you were doing.

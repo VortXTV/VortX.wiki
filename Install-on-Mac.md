@@ -1,6 +1,6 @@
 # Install on Mac
 
-The Mac app ships as a `.dmg` attached to the **[latest release](https://github.com/mamaclapper/VortX/releases/latest)**. Unlike the iPhone, iPad, and Apple TV builds, it needs no Apple ID and no re-signing, and it never expires. You just clear Apple's one-time download quarantine.
+The Mac app ships as a `.dmg` attached to the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. Unlike the iPhone, iPad, and Apple TV builds, it needs no Apple ID and no re-signing, and it never expires. You just clear Apple's one-time download quarantine.
 
 ## Is it safe? Why the warning?
 
@@ -8,11 +8,11 @@ VortX is open-source and handed out here on GitHub, not through the Mac App Stor
 
 > **"VortX" Not Opened. Apple could not verify "VortX" is free of malware that may harm your Mac or compromise your privacy.**
 
-That means *Apple does not know who signed it*, not that something is wrong. Every line of code is in [the repository](https://github.com/mamaclapper/VortX), the build is produced by the public [GitHub Actions workflow](https://github.com/mamaclapper/VortX/tree/main/.github/workflows) so you can read exactly what goes into it, and you can [build it yourself](Building-from-Source). Each release lists SHA-256 checksums so you can confirm your download matches what was published.
+That means *Apple does not know who signed it*, not that something is wrong. Every line of code is in [the repository](https://github.com/VortXTV/VortX), the build is produced by the public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows) so you can read exactly what goes into it, and you can [build it yourself](Building-from-Source). Each release lists SHA-256 checksums so you can confirm your download matches what was published.
 
 ## Steps
 
-1. Download `VortX-macOS-x.y.z.dmg` from the [latest release](https://github.com/mamaclapper/VortX/releases/latest).
+1. Download `VortX-macOS-x.y.z.dmg` from the [latest release](https://github.com/VortXTV/VortX/releases/latest).
 2. Open the `.dmg` and drag **VortX** into your **Applications** folder. Run it from Applications, not from inside the mounted disk image.
 3. Clear the quarantine, one of two ways:
 

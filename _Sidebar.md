@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/vortx-banner.svg" width="560" alt="VortX">
+  <img src="https://raw.githubusercontent.com/VortXTV/VortX/main/docs/vortx-banner.svg" width="560" alt="VortX">
 </p>
 
 **[Home](Home)**
@@ -19,4 +19,4 @@
 - [Building from Source](Building-from-Source)
 
 ---
-[Latest release](https://github.com/mamaclapper/VortX/releases/latest) · [Repo](https://github.com/mamaclapper/VortX) · [Issues](https://github.com/mamaclapper/VortX/issues)
+[Latest release](https://github.com/VortXTV/VortX/releases/latest) · [Repo](https://github.com/VortXTV/VortX) · [Issues](https://github.com/VortXTV/VortX/issues)

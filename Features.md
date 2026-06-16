@@ -4,7 +4,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 
 ## Browsing
 
-![Home](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/home.png)
+![Home](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/home.png)
 
 - **Home** with your real Continue Watching and every catalog from every installed add-on, built by the official engine so they match the official apps.
 - **A living backdrop** on Home, Discover, and Library: whichever title you focus fills the screen with its real backdrop art, year, rating, runtime, genres, and synopsis, with rows tucking away underneath as you browse deeper.
@@ -12,13 +12,13 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 - **Full-bleed pages.** Movie and episode pages let the artwork own the screen with details over it; episode pages show the still, air date, runtime, rating, and synopsis.
 - **Discover and Library filters:** type, catalog, genre, and sort, with the same living backdrop. Search runs across your add-ons, and installed add-ons are listed and removable in the app.
 
-![Discover](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/discover.png)
+![Discover](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/discover.png)
 
-![Library](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/library.png)
+![Library](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/library.png)
 
 ## Detail pages and the library
 
-![Detail](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/detail.png)
+![Detail](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/detail.png)
 
 - **Series open ready to play.** A Resume or Play button on the hero jumps to the right episode (in progress, or first unwatched), and the episode list opens on that season.
 - **Add to Library / Watch Later.** A chip on every movie and series page saves a title for later, reflecting the engine's own saved state so it stays correct everywhere.
@@ -33,7 +33,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 
 ## Sources
 
-![Streams](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/streams.png)
+![Streams](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/streams.png)
 
 - **Watch Now.** Every source from every add-on is ranked (cached and direct first, then resolution, remux, HDR) and one press plays the best. The button stays greyed with a live add-on counter until your sources finish answering, so it plays the best of everything, not the best of whatever loaded first.
 - **A two-level Quality picker.** Choose the tier (4K, 1080p, 720p, Others), then the flavor inside it (Dolby Vision, DTS-HD, BluRay, Atmos, WEB and the rest), each labeled with its file size, duplicates collapsed.
@@ -43,7 +43,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 
 ## Playback
 
-![Player](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/player.png)
+![Player](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/player.png)
 
 - **The codecs actually work:** TrueHD and Atmos, DTS-HD MA, EAC3, 4K, HDR, and Dolby Vision all play through libmpv.
 - **Real HDR and Dolby Vision output.** Starting HDR content switches the Apple TV HDMI link into the content's mode at its native frame rate, your TV lights its HDR or Dolby Vision badge, and the display returns to normal when playback ends. (Needs Match Dynamic Range under Settings, Video and Audio, Match Content on the Apple TV.)
@@ -56,7 +56,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 
 ## Profiles, free
 
-![Profiles](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/profiles.png)
+![Profiles](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/profiles.png)
 
 - A **"Who's watching?"** picker at launch when more than one profile exists, with no flash of the wrong profile's Home first.
 - Each profile keeps its own name, avatar, accent theme, and background; switching re-themes the whole app instantly.
@@ -67,7 +67,7 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 
 ## Settings and the rest
 
-![Settings](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/settings.png)
+![Settings](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/settings.png)
 
 - **Eight accent themes** plus a true-black OLED mode; the whole app, including the focused tab, repaints live when you switch.
 - **Direct Links Only** toggle to hide torrents and keep the engine off (the [Lite build](Full-vs-Lite) makes this permanent).
@@ -75,4 +75,4 @@ Everything the Apple TV app does today. The iPhone and iPad build shares the pla
 - An **in-app update notice** that checks for new releases.
 - A branded launch splash that honors Reduce Motion, a screen that stays awake during playback and sleeps when paused, and the option to point at your own streaming server.
 
-![Add-ons](https://raw.githubusercontent.com/mamaclapper/VortX/main/docs/screenshots/addons.png)
+![Add-ons](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/addons.png)
