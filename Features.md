@@ -1,6 +1,13 @@
 # Features
 
-Everything the Apple TV app does today. The iPhone and iPad build shares the player and server; a fully native iOS client on the engine is the next major piece (see [Roadmap](Roadmap)).
+Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac are all fully native on stremio-core and the libmpv player, at parity. Desktop (Windows and Linux) and Android are in active development on the same engine (see [Roadmap](Roadmap)).
+
+## Account and the 0.3.8 wave
+
+- **A free, end-to-end-encrypted VortX account.** Your profiles and settings sync across devices; the server only ever holds ciphertext. Full profile management on the web dashboard.
+- **40 languages**, following your device automatically, with right-to-left layout for Arabic, Hebrew, Persian, and Urdu.
+- **True Dolby Vision on iPhone and iPad** through Apple's AVPlayer for real DV passthrough on a capable display, with an automatic fallback to the built-in libmpv player. Apple TV and Mac follow.
+- **Per-profile add-ons** with live health checks, **Kids Mode**, **in-app debrid keys** (Real-Debrid, AllDebrid, Premiumize, TorBox), one-tap **quality presets**, **regex source filters**, profile **library export and import**, **Import from Stremio**, **Where to Watch**, **anime skip**, an in-player **frame grab**, **poster rating overlays**, and **eight seek-bar styles**.
 
 ## Browsing
 

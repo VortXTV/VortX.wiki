@@ -11,12 +11,12 @@
   <a href="https://github.com/VortXTV/VortX/releases/latest"><img src="https://img.shields.io/github/v/release/VortXTV/VortX?label=latest&color=4c8dff" alt="Latest release"></a>
   <a href="https://github.com/VortXTV/VortX/releases/latest"><img src="https://img.shields.io/github/downloads/VortXTV/VortX/total?color=4c8dff" alt="Downloads"></a>
   <a href="https://github.com/VortXTV/VortX/blob/main/LICENSE"><img src="https://img.shields.io/github/license/VortXTV/VortX?color=4c8dff" alt="License"></a>
-  <img src="https://img.shields.io/badge/platforms-tvOS%20%C2%B7%20iOS%20%C2%B7%20iPadOS-4c8dff" alt="Platforms">
+  <img src="https://img.shields.io/badge/platforms-tvOS%20%C2%B7%20iOS%20%C2%B7%20iPadOS%20%C2%B7%20macOS-4c8dff" alt="Platforms">
 </p>
 
 ---
 
-Apple pulled Stremio from the App Store. The official answer was sideloadable IPAs, but on **Apple TV** the only option is "Stremio Lite," which is deliberately feature limited. VortX closes that gap: a fully native Apple TV client on the same Rust engine the official apps use, with an iPhone and iPad build alongside it.
+Apple pulled Stremio from the App Store. The official answer was sideloadable IPAs, but on **Apple TV** the only option is "Stremio Lite," which is deliberately feature limited. VortX closes that gap: a fully native Apple TV client on the same Rust engine the official apps use, with native iPhone, iPad, and Mac builds alongside it. A free, end-to-end-encrypted account syncs your profiles and settings across them.
 
 It is not a replacement for the official apps, it is not affiliated with anyone, and it bundles no content and no add-ons. You sign in with your own account and bring your own add-ons.
 
