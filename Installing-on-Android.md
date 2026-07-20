@@ -29,6 +29,8 @@ This permission is per app and only needs granting once. You can turn it back of
 
 ## Install on Android TV
 
+**The quick way:** open the **Downloader** app on your TV and enter **`dl.vortx.tv`** in the URL field. It always fetches the newest VortX APK, so the same address keeps working for every future release.
+
 Android TV has no browser and no touch, so you bring the APK over one of two ways.
 
 **A sideloading helper app (Downloader-style).** Install a file-downloader app from the Play Store on the TV, the kind that takes a URL and fetches a file. On a phone or computer, open the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**, copy the APK asset's direct download link, and enter that URL in the downloader on the TV. When it finishes, open the download and install it, allowing installs from the downloader when prompted (the same **Install unknown apps** permission as above, granted to the downloader app).
