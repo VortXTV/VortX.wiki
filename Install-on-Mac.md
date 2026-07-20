@@ -38,4 +38,4 @@ Download the new release's `.dmg`, drag the app over the old one in Applications
 - **Torrents work on the Mac** too: it bundles the streaming server. If you only use debrid or direct links, turn on **Direct Links Only** in Settings.
 - Once VortX has an Apple Developer ID, the Mac build will be **notarized** and this warning goes away.
 
-Installing on a phone, tablet, or TV instead? See **[Installing on iPhone, iPad, and Apple TV](Installing)**.
+Installing on an Apple phone, tablet, or TV instead? See **[Installing on iPhone, iPad, and Apple TV](Installing)**. On Android? See **[Installing on Android](Installing-on-Android)**.

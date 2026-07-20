@@ -1,6 +1,6 @@
 # Features
 
-Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac are all fully native on stremio-core and the libmpv player, at parity. Desktop (Windows and Linux) and Android are in active development on the same engine (see [Roadmap](Roadmap)).
+Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac all run on a native Rust engine and the libmpv player, at parity. Android is native on the same engine and in beta (see **[Installing on Android](Installing-on-Android)** for what works on each screen today); desktop (Windows and Linux) is in active development (see [Roadmap](Roadmap)).
 
 ## Account and the 0.3.8 wave
 
@@ -13,7 +13,7 @@ Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac are all full
 
 ![Home](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/home.png)
 
-- **Home** with your real Continue Watching and every catalog from every installed add-on, built by the official engine so they match the official apps.
+- **Home** with your real Continue Watching and every catalog from every installed add-on, built by the native Rust engine so they come out right.
 - **A living backdrop** on Home, Discover, and Library: whichever title you focus fills the screen with its real backdrop art, year, rating, runtime, genres, and synopsis, with rows tucking away underneath as you browse deeper.
 - **A theme-colored focus glow** on every poster, so the focused card reads at a glance from across the room.
 - **Full-bleed pages.** Movie and episode pages let the artwork own the screen with details over it; episode pages show the still, air date, runtime, rating, and synopsis.
@@ -77,7 +77,7 @@ Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac are all full
 ![Settings](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/settings.png)
 
 - **Eight accent themes** plus a true-black OLED mode; the whole app, including the focused tab, repaints live when you switch.
-- **Direct Links Only** toggle to hide torrents and keep the engine off (the [Lite build](Full-vs-Lite) makes this permanent).
+- **Direct Links Only** toggle to hide torrents and keep the engine off ([VortX Lite](VortX-and-VortX-Lite) makes this permanent).
 - A **one-press Restart** in Settings, since Apple TV has no force quit, to bring the embedded server back if it ever needs it.
 - An **in-app update notice** that checks for new releases.
 - A branded launch splash that honors Reduce Motion, a screen that stays awake during playback and sleeps when paused, and the option to point at your own streaming server.

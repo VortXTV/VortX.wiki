@@ -7,8 +7,9 @@
 **Get started**
 - [Install on Mac](Install-on-Mac)
 - [Install on iPhone, iPad, Apple TV](Installing)
+- [Install on Android](Installing-on-Android)
 - [Updating](Installing#updating)
-- [Full vs Lite](Full-vs-Lite)
+- [VortX and VortX Lite](VortX-and-VortX-Lite)
 
 **Reference**
 - [Features](Features)

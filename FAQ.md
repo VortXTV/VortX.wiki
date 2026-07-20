@@ -6,15 +6,15 @@ It is unsigned on purpose. You re-sign it with your own identity, so nothing run
 
 ### What does it talk to?
 
-The Apple TV app talks to the official account API (api.strem.io) to sign in and sync, the add-ons you have installed, and whichever streaming server you point it at. Nothing else. No analytics, no telemetry, no third-party trackers. Your account token is kept in the device Keychain, not in plain preferences, and only ever goes to the official API.
+It signs in and syncs through your end-to-end-encrypted VortX account, where the server only ever holds ciphertext, plus the add-ons you have installed and whichever streaming server you point it at. Nothing else. No analytics, no telemetry, no third-party trackers. Your account token is kept in the device's secure storage (the Keychain on Apple), not in plain preferences.
 
 ### Does it come with content or add-ons?
 
 No. You sign in with your own account and bring your own add-ons. What you watch, and whether it is legal where you live, is on you.
 
-### Which Apple TV build do I want, Full or Lite?
+### Which Apple TV build do I want, VortX or VortX Lite?
 
-Full if you want torrents. Lite if you only use debrid or direct links and would rather the torrent engine not be present at all. The Full build also has a Direct Links Only switch that does the same thing without reinstalling. Full comparison on **[Full vs Lite](Full-vs-Lite)**.
+VortX if you want torrents. VortX Lite if you only use debrid or direct links and would rather the torrent engine not be present at all. VortX also has a Direct Links Only switch that does the same thing without reinstalling. See **[VortX and VortX Lite](VortX-and-VortX-Lite)** for the comparison.
 
 ### Do I need a VPN for torrents?
 
@@ -22,20 +22,24 @@ When you play a torrent your device joins a swarm and your IP is visible to othe
 
 ### Why is `server.js` bundled?
 
-The Full IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and VortX claims no rights to it. The Lite build omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
+The VortX IPAs include the streaming server's own proprietary file so the app works out of the box. It is unmodified and VortX claims no rights to it. VortX Lite omits it entirely. Swapping it for an open-source server is on the [Roadmap](Roadmap).
 
 ### Do my profiles and history sync across devices?
 
-Not yet. The profile roster and each profile's watch history live on the device for now. Cross-device sync returns once VortX has its own sync channel (on the [Roadmap](Roadmap)). Your account library and Continue Watching still sync through the official API as usual.
+Yes. Your profiles, settings, and watch progress sync across your devices through your end-to-end-encrypted VortX account, so the server only ever holds ciphertext. Sign in on each device with the same account and your Continue Watching, resume positions, and profile roster line up. On Android, sign-in and profile sync happen on the phone today and the TV reads that synced state (see **[Installing on Android](Installing-on-Android)**).
 
 ### How do I get real HDR and Dolby Vision?
 
 On the Apple TV, turn on Match Dynamic Range under Settings, Video and Audio, Match Content. Then starting HDR or Dolby Vision content switches the HDMI link into that mode and your TV lights its badge. If a Dolby Vision remux ever looks green or purple on your display, turn on the HDR compatibility toggle in the player's Playback panel to tone-map it to clean SDR.
 
-### iPhone and iPad behave differently from Apple TV. Why?
+### Do iPhone, iPad, and Mac work like the Apple TV app?
 
-For now, iPhone and iPad host the live web interface (with a native libmpv player), so a web update can occasionally disrupt them. A fully native iOS and iPad client on the engine is the next major piece of work and removes that dependency.
+Yes. Apple TV, iPhone, iPad, and Mac are all native on the same Rust engine and the libmpv player, at parity, so your catalogs, library, Continue Watching, and playback behave the same across them.
+
+### Is there an Android app?
+
+Yes, in beta. VortX ships a native Android app as an APK for phones, tablets, and Android TV, on the same engine as the Apple apps. It is a single APK, signed with a debug key for testing. See **[Installing on Android](Installing-on-Android)** for the install and what works on each screen today.
 
 ### Is this official or affiliated with Stremio?
 
-No. It is an independent community project, not affiliated with or endorsed by Stremio, Anthropic, or Apple. All names and trademarks belong to their owners.
+No. It is an independent community project, not affiliated with or endorsed by Stremio, Apple, or Google. All names and trademarks belong to their owners.

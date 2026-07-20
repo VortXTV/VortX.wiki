@@ -1,12 +1,12 @@
 # Installing on iPhone, iPad, and Apple TV
 
-> **On a Mac?** It installs differently (a `.dmg`, with no re-signing or expiry). See **[Install on Mac](Install-on-Mac)**.
+> **On a Mac or an Android device?** They install differently. The Mac uses a `.dmg` (no re-signing or expiry), and Android uses an APK. See **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
 
 The IPAs are attached to the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. They are unsigned because VortX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/VortXTV/VortX) and built by a public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows).
 
 Grab the IPA you need:
 
-- **Apple TV:** choose the **Full** build (`VortX-tvOS-x.y.z.ipa`, torrents included) or the smaller **Lite** build (`VortX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[Full vs Lite](Full-vs-Lite)**.
+- **Apple TV:** choose **VortX** (`VortX-tvOS-x.y.z.ipa`, torrents included) or the smaller **VortX Lite** (`VortX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
 - **iPhone and iPad:** the single iOS IPA covers both.
 
 ## The trade-off to understand first
@@ -61,6 +61,6 @@ Install the new version's IPA over the old one with the **same method and the sa
 
 > **Heads up:** some signing services and sideload flows cache by version. If a new build does not seem to take, delete the app first and reinstall, then confirm the version shown in Settings.
 
-If you switch signing identities, iOS treats it as a different app and you start fresh. You can move between the Full and Lite builds the same way.
+If you switch signing identities, iOS treats it as a different app and you start fresh. You can move between VortX and VortX Lite the same way.
 
 Something not working? See **[Troubleshooting](Troubleshooting)**.

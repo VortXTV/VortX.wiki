@@ -4,6 +4,10 @@
 
 Some signing services and sideload flows cache by version, so reinstalling can quietly keep the old build. **Delete the app first, then install**, and confirm the version shown in Settings matches the release you downloaded. (Your sign-in and settings live in the account and the device Keychain, so a clean reinstall does not lose them.)
 
+### The Android APK will not install
+
+Android blocks installs from unknown sources until you allow them. When the install prompt appears, allow installs for the app you are installing from (your browser or file manager), then try again. See **[Installing on Android](Installing-on-Android)**. If an update will not take, uninstall first, then reinstall; your VortX account keeps your profiles and sync, so a clean reinstall does not lose them.
+
 ### The app stopped opening after about a week
 
 A free Apple ID signs for 7 days. Re-sign with the same method and Apple ID and it opens again with everything intact. A paid developer account or a signing service signs for a year. See [Installing](Installing).
