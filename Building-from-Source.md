@@ -1,40 +1,32 @@
 # Building from Source
 
-> **Note:** The playback engines now live in private repositories, and the public build pipeline fetches them at pinned commits with integrity gates rather than building them from scratch here. Some steps below reflect the earlier all-local build; the public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows) is the current source of truth for how each platform is built. The Android app builds from its own native project.
+The build guide lives in the repository: **[Build and source boundaries](https://github.com/VortXTV/VortX/blob/main/docs/BUILDING.md)**. This page is a short summary for contributors.
 
-You need macOS with Xcode, [XcodeGen](https://github.com/yonaskolb/XcodeGen), Node and pnpm (for the iOS web bundle), and Rust nightly with rust-src (for the tvOS engine). MPVKit comes in over Swift Package Manager. Nothing else needs to be installed locally: the fetch script downloads anything it cannot find.
+## What the public code covers
 
-```bash
-# 1) Streaming-server deps: NodeMobile (tvOS-enabled build from this repo's vendor
-#    release), server.js (from a local desktop app if present, otherwise the public
-#    CDN), and the bundled subtitle fallback fonts.
-./scripts/fetch-server-deps.sh
+The [public repository](https://github.com/VortXTV/VortX) holds the app code for Apple TV, iPhone, iPad, Mac and Android, the browser client, documentation and tests. The playback engine that ships in the release packages is not part of the public repository, so **a complete shipping build is not possible from a public clone alone**.
 
-# 2) iOS only: build the web bundle
-./scripts/build-web.sh
+If you just want to use VortX, install the official packages instead: **[iPhone, iPad and Apple TV](Installing)**, **[Mac](Install-on-Mac)** or **[Android](Installing-on-Android)**.
 
-# 3) tvOS only: build the native Rust engine into an xcframework
-#    (needs Rust nightly + rust-src)
-./scripts/build-core-xcframework.sh
+## What you can do as a contributor
 
-# 4) Generate the project and build (unsigned, for sideloading)
-cd app && xcodegen generate
+- Read and review the app code, documentation and policies.
+- Run the checks and fixture tests that do not need the engine.
+- Fix a bug or improve the app code, and open a pull request.
 
-# VortX for Apple TV (with torrents):
-xcodebuild -scheme VortXTV        -sdk appletvos -destination 'generic/platform=tvOS' -configuration Release CODE_SIGNING_ALLOWED=NO build
-# VortX Lite for Apple TV (no embedded server):
-xcodebuild -scheme VortXTVLite    -sdk appletvos -destination 'generic/platform=tvOS' -configuration Release CODE_SIGNING_ALLOWED=NO build
-# iPhone and iPad build:
-xcodebuild -scheme VortXiOSNative -sdk iphoneos  -destination 'generic/platform=iOS'  -configuration Release CODE_SIGNING_ALLOWED=NO build
+## Where to find the details
 
-# 5) Wrap the built .app into an .ipa
-./scripts/repackage-ipa.sh <dir-with-Payload> build/VortX.ipa
-```
+- **Apple:** the project is described in `app/project.yml` and generated with [XcodeGen](https://github.com/yonaskolb/XcodeGen). BUILDING.md explains how the release project is generated, and the release workflow in `.github/workflows/` has the exact steps for each source revision.
+- **Android:** the Gradle project is under `android/`, with two builds, mpv and Media3, that each include the phone, tablet and TV interfaces. The Android workflows in `.github/workflows/` list the toolchain and commands, and BUILDING.md covers the checks you can run without the engine.
+- **Browser client:** see [webapp/README.md](https://github.com/VortXTV/VortX/blob/main/webapp/README.md).
 
-`server.js` is not committed here because it is the streaming server's own proprietary file. The script prefers a copy from a local desktop install (set `STREMIO_APP` to point at one) and otherwise downloads the standard desktop build from the public CDN, so a fresh clone builds without any local install.
+## Before you contribute
 
-## How the tvOS app fits together
+- Read [CONTRIBUTING.md](https://github.com/VortXTV/VortX/blob/main/CONTRIBUTING.md). Contributions need the [CLA](https://github.com/VortXTV/VortX/blob/main/CLA.md).
+- Install the repository's git hooks with `scripts/install-git-hooks.sh`, and keep them on when you push.
+- Keep credentials, private links, raw logs and generated build files out of your commits.
+- Keep changes focused, and say which checks you ran.
 
-It started out talking to add-ons by hand, which kept getting small things wrong, so it was moved onto a native Rust engine. The engine is built as a static library, packaged as `StremioXCore.xcframework`, and talks to Swift as plain JSON over a C interface (see the `core/` folder). The SwiftUI screens send the engine actions and render whatever state it hands back. There is more in the repo's engine docs.
+## Checking a release
 
-The iPhone, iPad, and Mac apps are now native on the same Rust engine and libmpv player as the Apple TV app. An earlier iOS build hosted the live web interface in a WKWebView with the streaming server running through nodejs-mobile; the native client has since replaced it.
+Each release includes SHA-256 checksums and a CI provenance file that links each package to its source and build run. See the [releases page](https://github.com/VortXTV/VortX/releases).

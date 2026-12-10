@@ -5,19 +5,21 @@
 **[Home](Home)**
 
 **Get started**
-- [Install on Mac](Install-on-Mac)
 - [Install on iPhone, iPad, Apple TV](Installing)
+- [Install on Mac](Install-on-Mac)
 - [Install on Android](Installing-on-Android)
 - [Updating](Installing#updating)
 - [VortX and VortX Lite](VortX-and-VortX-Lite)
 
-**Reference**
+**Using VortX**
 - [Features](Features)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
+
+**Project**
 - [Roadmap](Roadmap)
 - [Changelog](Changelog)
 - [Building from Source](Building-from-Source)
 
 ---
-[Latest release](https://github.com/VortXTV/VortX/releases/latest) · [Repo](https://github.com/VortXTV/VortX) · [Issues](https://github.com/VortXTV/VortX/issues)
+[Latest release](https://github.com/VortXTV/VortX/releases/latest) · [Repo](https://github.com/VortXTV/VortX) · [Issues](https://github.com/VortXTV/VortX/issues) · [Discussions](https://github.com/VortXTV/VortX/discussions)
