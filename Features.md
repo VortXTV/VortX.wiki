@@ -1,85 +1,107 @@
 # Features
 
-Everything the Apple apps do today. Apple TV, iPhone, iPad, and Mac all run on a native Rust engine and the libmpv player, at parity. Android is native on the same engine and in beta (see **[Installing on Android](Installing-on-Android)** for what works on each screen today); desktop (Windows and Linux) is in active development (see [Roadmap](Roadmap)).
+This page describes VortX 0.5.7. Apple TV, iPhone, iPad and Mac are native SwiftUI apps, and the Android app is native for phones, tablets and Android TV. All of them run on the VortX engine and share your VortX account. Where a feature is limited to certain devices, it says so.
 
-## Account and the 0.3.8 wave
+What you see can depend on your device, its operating system, the player engine, the source and your TV or speakers. The Android app is newer than the Apple apps, so some features reach it later. For release-by-release detail, see the [releases page](https://github.com/VortXTV/VortX/releases).
 
-- **A free, end-to-end-encrypted VortX account.** Your profiles and settings sync across devices; the server only ever holds ciphertext. Full profile management on the web dashboard.
-- **40 languages**, following your device automatically, with right-to-left layout for Arabic, Hebrew, Persian, and Urdu.
-- **True Dolby Vision on iPhone and iPad** through Apple's AVPlayer for real DV passthrough on a capable display, with an automatic fallback to the built-in libmpv player. Apple TV and Mac follow.
-- **Per-profile add-ons** with live health checks, **Kids Mode**, **in-app debrid keys** (Real-Debrid, AllDebrid, Premiumize, TorBox), one-tap **quality presets**, **regex source filters**, profile **library export and import**, **Import from Stremio**, **Where to Watch**, **anime skip**, an in-player **frame grab**, **poster rating overlays**, and **eight seek-bar styles**.
+The screenshots show the Apple TV app. Some screens look a little different in newer releases and on other devices.
 
 ## Browsing
 
 ![Home](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/home.png)
 
-- **Home** with your real Continue Watching and every catalog from every installed add-on, built by the native Rust engine so they come out right.
-- **A living backdrop** on Home, Discover, and Library: whichever title you focus fills the screen with its real backdrop art, year, rating, runtime, genres, and synopsis, with rows tucking away underneath as you browse deeper.
-- **A theme-colored focus glow** on every poster, so the focused card reads at a glance from across the room.
-- **Full-bleed pages.** Movie and episode pages let the artwork own the screen with details over it; episode pages show the still, air date, runtime, rating, and synopsis.
-- **Discover and Library filters:** type, catalog, genre, and sort, with the same living backdrop. Search runs across your add-ons, and installed add-ons are listed and removable in the app.
+- **A cinematic Home** with Continue Watching, your add-ons' catalogs, featured artwork and trailers. Whichever title you focus on fills the screen with its artwork and details.
+- **Arrange Home your way.** Hide and reorder Home sections and catalogs so the rows you use most stay close.
+- **For You and Collections.** Set interests per profile for For You rows, build smart collections from rules such as genre, cast, year and rating, and group collections inside each other with their own order and artwork. Compatible collection files can be imported and refreshed.
+- **Discover, Library and Search**, with catalog, type, genre and sort filters where the add-on supports them. Filter your saved titles by genre.
+- **Surprise me.** Let VortX pick an unwatched title from Home, your Library or a show's episodes, then open it or play it straight away.
+- **Quick View** on Mac, iPhone and iPad shows larger artwork, the title logo, key facts, genres, cast and a button to view streams, without leaving the page you are on.
+- **Watch Stats** on iPhone, iPad, Mac and Android shows what you have been watching.
 
 ![Discover](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/discover.png)
 
 ![Library](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/library.png)
 
-## Detail pages and the library
+## Title pages
 
 ![Detail](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/detail.png)
 
-- **Series open ready to play.** A Resume or Play button on the hero jumps to the right episode (in progress, or first unwatched), and the episode list opens on that season.
-- **Add to Library / Watch Later.** A chip on every movie and series page saves a title for later, reflecting the engine's own saved state so it stays correct everywhere.
-- **Watched state.** Partly watched episodes show a progress stripe, watched episodes show a tick. Per-season and whole-series watched and unwatched controls live in a long-press menu and a visible `...` menu.
-- **Long-press menus everywhere:** dismiss from Continue Watching or open its full Details page, add to or remove from the library, mark watched or unwatched by episode, season, or series. Finished titles leave Continue Watching on their own.
-
-## Continue Watching that just plays
-
-- Click a Continue Watching card and it **resumes the exact stream you were on**, at the exact position, straight into the player, with no detour through the detail page.
-- A **Details** option in the long-press menu opens the full page when you do want a different episode or quality.
-- The exact link is remembered per profile; expired debrid links fall into the player's retry screen.
+- **Movie and series pages** with cast, ratings, trailers, seasons and episode progress, plus where a title is available to stream.
+- **Series open ready to play.** Resume or Play jumps to the right episode, and the episode list opens on the right season.
+- **Watched controls** for an episode, a season or a whole series, and progress markers on episodes you have started.
+- **Add to Library** from any title page.
+- **Play Download.** If you have downloaded a movie or episode, play it from its title page, even offline.
 
 ## Sources
 
-![Streams](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/streams.png)
+![Sources](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/streams.png)
 
-- **Watch Now.** Every source from every add-on is ranked (cached and direct first, then resolution, remux, HDR) and one press plays the best. The button stays greyed with a live add-on counter until your sources finish answering, so it plays the best of everything, not the best of whatever loaded first.
-- **A two-level Quality picker.** Choose the tier (4K, 1080p, 720p, Others), then the flavor inside it (Dolby Vision, DTS-HD, BluRay, Atmos, WEB and the rest), each labeled with its file size, duplicates collapsed.
-- **A full, labeled list.** The "All sources" list shows resolution, remux or BluRay or WEB, DV or HDR, Atmos or DTS-HD, codec, cached, and file size, with the top few per add-on so one add-on returning hundreds cannot bury the rest.
-- **Torrents and debrid.** Torrents stream through the embedded server with the patience a cold swarm needs (a live peer count and speed under the spinner) and announce over TCP and TLS trackers as well as the usual ones. Debrid and direct URLs play straight through.
-- **Play a link.** From Search, paste a direct video URL, a magnet, a bare host, or a debrid or usenet link resolved to http(s), and it plays.
+- **Add-ons by manifest URL.** Install Stremio-compatible add-ons, choose which ones each profile sees and in what order, refresh an add-on's configuration, or change its address. Add-ons you host yourself on your home network, on the same device or on Tailscale work too.
+- **Watch Now** ranks every source from every add-on and plays the best one with one press.
+- **Quality choices and All sources.** Pick a quality, or open the complete list with resolution, format, HDR, audio, file size and cached status when the provider supplies them.
+- **Source filters.** Narrow the list by title match on release names, or narrow what is shown without changing the stream you already picked.
+- **Debrid services.** Add your Real-Debrid, AllDebrid, Premiumize or TorBox key in the app.
+- **Torrents** through the built-in streaming server, on the apps that include it. On Apple TV that is VortX, not VortX Lite. See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
+- **Usenet** through your own news servers or supported services.
+- **Your own media.** Plex, Jellyfin and Emby, plus network shares such as SMB and WebDAV on the device.
+- **Live TV you bring.** Add M3U or Xtream playlists with guide data. What works depends on your provider.
+- **Play a link.** Paste a direct video link or a magnet link and play it.
+- **Direct Links Only** hides torrent sources whenever you want.
 
 ## Playback
 
 ![Player](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/player.png)
 
-- **The codecs actually work:** TrueHD and Atmos, DTS-HD MA, EAC3, 4K, HDR, and Dolby Vision all play through libmpv.
-- **Real HDR and Dolby Vision output.** Starting HDR content switches the Apple TV HDMI link into the content's mode at its native frame rate, your TV lights its HDR or Dolby Vision badge, and the display returns to normal when playback ends. (Needs Match Dynamic Range under Settings, Video and Audio, Match Content on the Apple TV.)
-- **A Dolby Vision / HDR compatibility toggle** for the rare displays where a Profile 7 remux comes out green or purple: it tone-maps down to clean SDR. Off by default.
-- **Seamless binge.** The next episode is fetched and ranked in the background at the halfway mark, woken up just before the credits so there is no provider cold start, and locked to the same release group, so episode two never jumps quality or edition mid-binge.
-- **Per-series quality memory.** Watch Now remembers, per series and per profile, the quality you last played and opens in it again. Cached and instant sources still win.
-- **Stall recovery.** If the picture freezes while not buffering, the player reloads in place at your position; if a source keeps stalling, you land on the source list instead of a dead screen. You can switch sources mid-playback, and a failed stream offers the source list in one press.
-- **Stream link QR.** The Playback panel shows the playing stream as a QR code (a magnet for torrents) to scan with your phone and keep watching there.
-- **And:** playback speed, a live playback-info overlay (resolution, codec, hardware decode, FPS, dropped frames, buffer), skip intro / recap / credits, smart audio and subtitle selection from your preferred languages, language-grouped track pickers, subtitle styling and sync, bundled fonts for every script, a seekable scrubber with accelerating hold-to-seek, fit / zoom / stretch aspect modes, and resume across sessions. Live progress flows back to your account as you watch.
+- **Choose your player engine on Apple.** Auto is the default and picks for you. You can also choose libmpv, AVPlayer, or AetherEngine on iPhone and iPad with iOS or iPadOS 18, Mac with macOS 15 and Apple TV with tvOS 18. Change it in **Settings > Playback > Player engine**, for one source, or from the player. If AetherEngine cannot play a source, VortX can carry on with its own player at the same position.
+- **Two players on Android.** The mpv build plays with mpv and Media3, and the Media3 build with Media3. See **[Installing on Android](Installing-on-Android)**.
+- **HDR, Dolby Vision and surround sound** where your device, player, source and TV or speakers support them. On Apple TV, **Match Frame Rate** sends films at their own frame rate, so 24p titles play smoothly.
+- **Audio and subtitles.** Pick tracks, set preferred languages, style and time subtitles, and use subtitles from your subtitle add-ons in the built-in players. VortX can line add-on subtitles up with what is playing by itself.
+- **Session audio presets.** Normal, Dialogue and Night adjust the sound for the current playback, where the player and audio output support it.
+- **Skip intro, recap and credits** when timings or chapters are available, with an optional auto-skip.
+- **Next episode, ready.** VortX prepares the next episode in the background.
+- **Seek previews** on the scrubber, a playback information overlay, playback speed and aspect controls.
+- **Keyboard shortcuts.** Space or K to play or pause, J and L to seek, M to mute, C for subtitles, S to skip, P and N for the previous and next episode, and more.
+- **Playback queues and saved playlists.** Add a title to play next or to the end of the queue. Create named playlists that sync with your profile.
+- **Artwork while a video opens**, and badges that describe the video and tracks actually playing.
+- **Google Cast** on iPhone and iPad, and for compatible sources on Android. **AirPlay** and **Picture-in-Picture** where the player supports them.
+- **Seek bar styles.** Fourteen looks for the seek bar on Apple.
 
-## Profiles, free
+## Downloads
+
+- **Download movies and episodes** to watch offline on Apple and Android, and resume them from Continue Watching.
+- **Autoplay through downloaded episodes**, including into the next season when that file is downloaded too.
+- **Choose a downloads folder on Mac**, including one on a connected drive.
+- On Apple TV, the system can clear downloads when it runs short of storage.
+
+## Profiles, accounts and sync
 
 ![Profiles](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/profiles.png)
 
-- A **"Who's watching?"** picker at launch when more than one profile exists, with no flash of the wrong profile's Home first.
-- Each profile keeps its own name, avatar, accent theme, and background; switching re-themes the whole app instantly.
-- Each profile keeps its **own watch history**: its own Continue Watching, resume positions, and watched markers, invisible to the others.
-- An optional **4-digit PIN** gates any profile, stored as a salted hash so it can be changed but never read back.
-- A profile can share the main account or **sign into its own**; switching keeps every session valid.
-- **QR sign-in:** scan a code with your phone instead of typing a password with the remote. Password sign-in stays as a fallback.
+- **A free VortX account** keeps your profiles, settings and watch progress in step on every device, end-to-end encrypted. Settings that only make sense on one device, and sign-ins for local things such as network shares, stay on that device.
+- **Profiles for everyone**, each with its own name, avatar, look, watch history and Continue Watching, an optional PIN, and kids profiles.
+- **QR sign-in** on Apple TV and Android TV: scan a code with your phone instead of typing with the remote.
+- **Trakt and SIMKL**, kept separate from your VortX account.
+- **Import from Stremio.** Bring in your add-ons, library and watch history from a Stremio account. This is optional.
+- **The Top Shelf** on Apple TV shows your Continue Watching. This is in VortX, not VortX Lite.
 
-## Settings and the rest
+## Backup, recovery and help
+
+- **Backup & Restore** in Settings, with library export and import on iPhone, iPad and Mac, and QR backup and restore through your phone on Apple TV.
+- **Tools on the profile picker.** If profiles will not open, download an encrypted backup, prepare a repaired copy, restore after reviewing it, or export diagnostics.
+- **Diagnostic export** from Settings, and from the sign-in and profile screens when normal browsing is not available.
+
+## Look and feel
 
 ![Settings](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/settings.png)
 
-- **Eight accent themes** plus a true-black OLED mode; the whole app, including the focused tab, repaints live when you switch.
-- **Direct Links Only** toggle to hide torrents and keep the engine off ([VortX Lite](VortX-and-VortX-Lite) makes this permanent).
-- A **one-press Restart** in Settings, since Apple TV has no force quit, to bring the embedded server back if it ever needs it.
-- An **in-app update notice** that checks for new releases.
-- A branded launch splash that honors Reduce Motion, a screen that stays awake during playback and sleeps when paused, and the option to point at your own streaming server.
+- **Nine accent colours** and a true-black mode on Apple.
+- **More than 100 languages**, following your device.
+- **Effects controls** for artwork, glass, blur and animation on supported screens.
+- **Searchable Settings** on Apple TV, sorted into focused sections.
+- **Update notices** when a new release is out.
 
 ![Add-ons](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/addons.png)
+
+## Coming next
+
+See the **[Roadmap](Roadmap)**.

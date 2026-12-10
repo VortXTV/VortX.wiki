@@ -4,64 +4,79 @@
 
 <p align="center">
   <strong>Everything. VortXed.</strong><br>
-  Video, Audio, Live TV. Native on every screen.
+  Your library, your sources, your screen.
 </p>
 
 <p align="center">
   <a href="https://github.com/VortXTV/VortX/releases/latest"><img src="https://img.shields.io/github/v/release/VortXTV/VortX?label=latest&color=4c8dff" alt="Latest release"></a>
-  <a href="https://github.com/VortXTV/VortX/releases/latest"><img src="https://img.shields.io/github/downloads/VortXTV/VortX/total?color=4c8dff" alt="Downloads"></a>
+  <a href="https://github.com/VortXTV/VortX/releases"><img src="https://img.shields.io/github/downloads/VortXTV/VortX/total?color=4c8dff" alt="Downloads"></a>
   <a href="https://github.com/VortXTV/VortX/blob/main/LICENSE"><img src="https://img.shields.io/github/license/VortXTV/VortX?color=4c8dff" alt="License"></a>
   <img src="https://img.shields.io/badge/platforms-tvOS%20%C2%B7%20iOS%20%C2%B7%20iPadOS%20%C2%B7%20macOS%20%C2%B7%20Android-4c8dff" alt="Platforms">
 </p>
 
 ---
 
-VortX is a fully native app for watching your media across **Apple TV**, iPhone, iPad, and Mac, built on a native Rust engine so your catalogs, library, and Continue Watching come out right. Android joins in beta, native on the same engine, on phones, tablets, and Android TV. A free, end-to-end-encrypted account syncs your profiles and settings across all of them.
+VortX is a native app for watching your media on **Apple TV, iPhone, iPad and Mac**, with an **Android app for phones, tablets and TVs** alongside them. Browse the catalogs from your add-ons and your own media servers, pick a source, and play it in a player made for each device. A free VortX account keeps your profiles, settings and watch progress together on all of them, with end-to-end encryption.
 
-It is an independent project, it is not affiliated with anyone, and it bundles no content and no add-ons. You sign in with your own account and bring your own add-ons.
+VortX does not come with a movie or TV subscription and does not host any content. It plays the sources you set up yourself: add-ons, debrid services, usenet, your own media servers and network shares, and live TV playlists you bring.
 
-_Current build: **0.3.14 Beta 5**._
+**[Download the latest release](https://github.com/VortXTV/VortX/releases/latest)** · **[Website](https://vortx.tv)** · **[Report a problem](https://github.com/VortXTV/VortX/issues)** · **[Ideas and questions](https://github.com/VortXTV/VortX/discussions)** · **[Community](https://www.reddit.com/r/Vortx)**
+
+## Which download do I need?
+
+| Device | Download | Needs |
+|---|---|---|
+| iPhone and iPad | The iOS app (`.ipa`) | iOS or iPadOS 16 or later |
+| Apple TV | **VortX** or **VortX Lite** (`.ipa`) | tvOS 18 or later |
+| Mac with Apple silicon | The Mac app (`.dmg`) | macOS 14 or later |
+| Android phone, tablet and TV | The **mpv build** or the **Media3 build** (`.apk`) | Android 8.0 or later |
+
+The Android app is newer than the Apple apps, so some features and polish reach it later. Windows, Linux, LG and Samsung TV versions are in development and are not part of the current release.
 
 ## Jump to
 
 | | |
 |---|---|
-| 📥 **[Installing](Installing)** | Sideload on Apple TV, iPhone, or iPad |
-| 🤖 **[Installing on Android](Installing-on-Android)** | Sideload the APK on phone, tablet, or Android TV |
-| ✨ **[Features](Features)** | Everything the app does, with screenshots |
-| 🧩 **[VortX and VortX Lite](VortX-and-VortX-Lite)** | Which Apple TV build to pick |
-| 🛠 **[Building from Source](Building-from-Source)** | Build the IPAs yourself |
-| ❓ **[FAQ](FAQ)** | Unsigned builds, privacy, the server |
-| 🩺 **[Troubleshooting](Troubleshooting)** | When something is not working |
-| 🗺 **[Roadmap](Roadmap)** | Shipped, and what is next |
+| **[Installing on iPhone, iPad and Apple TV](Installing)** | Sign and install the app, and keep it updated |
+| **[Install on Mac](Install-on-Mac)** | Get past the first-launch warning |
+| **[Installing on Android](Installing-on-Android)** | Phones, tablets and Android TV |
+| **[VortX and VortX Lite](VortX-and-VortX-Lite)** | Which Apple TV app to pick |
+| **[Features](Features)** | What the apps do, with screenshots |
+| **[FAQ](FAQ)** | Signing, privacy, accounts and add-ons |
+| **[Troubleshooting](Troubleshooting)** | When something is not working |
+| **[Roadmap](Roadmap)** | What we are working on next |
+| **[Changelog](Changelog)** | Where to find the release notes |
+| **[Building from Source](Building-from-Source)** | What the public code covers, for contributors |
 
 ## A look at it
 
-The home screen, with your real Continue Watching and every catalog from your add-ons. Whichever title you focus fills the screen with its artwork, and the focused card carries a soft glow in your accent color.
+These screenshots show the Apple TV app. Some screens look a little different in newer releases and on other devices.
+
+Home, with Continue Watching, your catalogs and artwork for whatever you focus on.
 
 ![Home](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/home.png)
 
-Full-bleed movie and series pages, with Watch Now ranking every source as your add-ons answer.
+Every source from your add-ons, ranked, with quality, size and format at a glance.
 
-![Streams](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/streams.png)
+![Sources](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/streams.png)
 
-A native libmpv player with real HDR and Dolby Vision output, skip intro and credits, stall recovery, and a stream link you can send to your phone as a QR code.
+The player, with audio and subtitle choices, skip intro and credits, and playback details.
 
 ![Player](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/player.png)
 
 More screens are on the **[Features](Features)** page.
 
-## The short version of what you get
+## The short version
 
-- **Native on the real engine.** No WebKit on tvOS, so the Apple TV app is fully native SwiftUI on a native Rust engine compiled straight in. Your catalogs, library, and Continue Watching come out right because the real engine builds them.
-- **The codecs actually work.** TrueHD and Atmos, DTS-HD MA, EAC3, 4K, HDR, and Dolby Vision all play through libmpv, with real HDR and Dolby Vision output to your TV.
-- **Sources ranked for you.** Watch Now ranks every source from every add-on and plays the best with one press, with a two-level quality picker and a full labeled list one button away.
-- **Torrents and debrid.** VortX streams torrents through a built-in server; debrid and direct links play on both variants.
-- **Free profiles.** A "Who's watching?" picker, per-profile themes and history, an optional PIN, and optionally a separate account per profile.
-- **Seamless binge.** The next episode is fetched, ranked, and warmed up before the credits, locked to the same release group so quality never jumps mid-season.
+- **Native on every device.** SwiftUI on Apple TV, iPhone, iPad and Mac, and a native Android app, all on the VortX engine. No web wrapper.
+- **Your sources, ranked.** Watch Now ranks every source from every add-on and plays the best one with one press. The complete, labelled list is one button away.
+- **More ways to play.** Debrid services, torrents in the apps that include the built-in streaming server, usenet, Plex, Jellyfin and Emby, network shares, and your own live TV playlists.
+- **A player you can tune.** Choose between player engines on Apple, pick audio and subtitle tracks, use add-on subtitles, skip intros and credits, and play downloads offline.
+- **Profiles for everyone.** Each profile gets its own look, history and Continue Watching, with an optional PIN and kids profiles.
+- **Your data stays yours.** Your account data is end-to-end encrypted, and backups and recovery tools are built in.
 
-The complete list is on **[Features](Features)**.
+Everything else is on **[Features](Features)**.
 
 ## Not affiliated
 
-An independent community project, not affiliated with or endorsed by Stremio, Apple, or Google. All names and trademarks belong to their owners. What you watch, and whether it is legal where you live, is on you.
+VortX is an independent project. It is not affiliated with or endorsed by Stremio, Apple, Google or any content provider. All names and trademarks belong to their owners. Use only sources you are allowed to access.

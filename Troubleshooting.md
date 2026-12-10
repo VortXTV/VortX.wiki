@@ -1,42 +1,59 @@
 # Troubleshooting
 
-### A new build does not seem to install
+Before you try anything drastic, one rule: **do not delete the app, reset your account, clear the app's storage or remove Keychain items just to get past an error.** That can lose data kept only on the device, and a recovery tool cannot bring back a key that is already gone. Export a diagnostic log first. The repository's [Help and diagnostics](https://github.com/VortXTV/VortX/blob/main/docs/SUPPORT.md) guide explains how on each device.
 
-Some signing services and sideload flows cache by version, so reinstalling can quietly keep the old build. **Delete the app first, then install**, and confirm the version shown in Settings matches the release you downloaded. (Your sign-in and settings live in the account and the device Keychain, so a clean reinstall does not lose them.)
+### A new version does not seem to install
+
+- Open Settings in VortX and check the version and build against the release you downloaded.
+- Make sure you installed the same app you had before. On Apple TV, VortX and VortX Lite are separate apps, so installing one does not update the other. On Android, update with the same build, mpv or Media3.
+- On iPhone, iPad and Apple TV, sign with the same tool and the same Apple ID as before. A different signing identity can make the system treat VortX as a different app.
+- If it still will not take, open an [issue](https://github.com/VortXTV/VortX/issues) with what you tried, rather than deleting the app first.
 
 ### The Android APK will not install
 
-Android blocks installs from unknown sources until you allow them. When the install prompt appears, allow installs for the app you are installing from (your browser or file manager), then try again. See **[Installing on Android](Installing-on-Android)**. If an update will not take, uninstall first, then reinstall; your VortX account keeps your profiles and sync, so a clean reinstall does not lose them.
+Android blocks installs from unknown sources until you allow them. When the install prompt appears, allow installs for the app you are installing from, such as your browser or file manager, then try again. See **[Installing on Android](Installing-on-Android)**.
+
+If Android refuses an **update**, write down the exact message and include it in an [issue](https://github.com/VortXTV/VortX/issues). Do not uninstall to get around it, because that removes anything kept only on the device.
 
 ### The app stopped opening after about a week
 
-A free Apple ID signs for 7 days. Re-sign with the same method and Apple ID and it opens again with everything intact. A paid developer account or a signing service signs for a year. See [Installing](Installing).
+An app signed with a free Apple ID runs for 7 days. Sign it again with the same tool and the same Apple ID and it opens again. A paid Apple Developer account lasts a year. See **[Installing](Installing)**.
 
-### A stream will not start ("this source did not load")
+### macOS will not open VortX, or keeps asking about the Keychain
 
-- **Debrid or direct link:** the link may have expired or the file may not be cached. Press the source list and pick another. Real-Debrid in particular purged its cache and throttles, so its sources rank last on purpose.
-- **Torrent:** a cold or poorly seeded swarm can take time, or have no reachable peers. The spinner shows a live peer count and speed; if it stays at zero peers, the swarm has nobody reachable and another source is the move. Torrents are also the least reliable path on Apple TV in general; debrid and direct links are steadier.
+The first time, use **System Settings > Privacy & Security > Open Anyway**, or the Terminal command on **[Install on Mac](Install-on-Mac)**. After an update, macOS may ask whether VortX can use its saved Keychain items. Allow a prompt you expect that names VortX. If the prompts keep coming back or access is denied, report it with your version and build, and do not delete the Keychain items.
 
-### The streaming server shows offline, or torrents will not play at all
+### Profiles will not open, or sync seems stuck
 
-Apple TV has no force quit, so use the **Restart** button in Settings to bring the embedded server back. If you are on the **Lite** build, or have **Direct Links Only** turned on, torrents are disabled by design, that is expected. Debrid and direct links do not need the server.
+- Open **Tools** on the profile picker. From there you can export diagnostics, download an encrypted backup, and prepare or restore a repaired copy.
+- In Settings, **VortX account & sync** shows the last successful sync and offers **Sync now**.
+- A local save is not the same as a finished sync. If another device still opens your profiles, note when it last synced, and do not reset it to make the devices match.
+- Then open an [issue](https://github.com/VortXTV/VortX/issues) with the exact message, when it appears, and a diagnostic export you have checked for private details.
 
-### HDR or Dolby Vision content looks washed out, or the TV badge never appears
+### A stream will not start
 
-Turn on Match Dynamic Range on the Apple TV: Settings, Video and Audio, Match Content, Match Dynamic Range. The app can only switch the display into HDR or Dolby Vision when the system allows it.
+- **Try another source.** Press Back to the source list and pick a different one. A debrid link may have expired, or the file may not be cached.
+- **Give slow add-ons a moment.** Some add-ons take a while to answer. Results appear as they arrive.
+- **Torrents:** a swarm with few or no reachable peers can take a long time or not start at all. Another source is usually the quicker fix.
+- **Change the player engine.** On Apple, if a stream will not start, choose **Always libmpv** under **Settings > Playback > Player engine**, or pick an engine for that one source.
 
-### A Dolby Vision remux looks green or purple
+### Torrents do not play at all
 
-A few displays mishandle Dolby Vision Profile 7. Open the player's Playback panel and turn on the **HDR compatibility** toggle, which tone-maps HDR and Dolby Vision down to clean SDR. It is off by default.
+- On **VortX Lite**, or with **Direct Links Only** turned on, torrents are off by design. Direct links and debrid sources still play.
+- On Apple TV, there is no force quit. Use **Restart App** in Settings to restart VortX and its built-in streaming server, then open VortX again from the Home Screen.
 
-### The official Stremio app shows "Serialization error: state.watched"
+### HDR or Dolby Vision does not show up on Apple TV
 
-An early VortX build (0.2.7 to 0.2.9 build 30) briefly tried to sync profiles through the account's library storage, which could trip this in the official apps. Current builds scrub those documents from the account automatically on launch, which fixes the official apps too. Open this version of VortX once, then give the official app a minute to resync.
+In the Apple TV's own Settings, go to **Video and Audio > Match Content** and turn on **Match Dynamic Range**. VortX can only switch your TV into HDR or Dolby Vision when the system allows it. The result also depends on the source, the player engine and your TV.
 
-### Playback is choppy or stalls on 4K
+### Playback stalls or stutters
 
-The player keeps a read-ahead buffer sized to what the Apple TV can hold, and reloads in place if the picture freezes. If a particular source keeps stalling, switch to another from the source list (one press from the failed-stream screen, or the in-player switcher). A weak network or an overloaded debrid host is usually the cause rather than the app.
+Try another source from the source list or the in-player source switcher. A slow network or a busy host is the usual cause. On Apple TV, turn on **Match Frame Rate** in the Apple TV's Settings and in VortX's Settings for smooth 24p film. If one particular source keeps stalling, include it in your report, without the private link.
+
+### A downloaded title will not play on Apple TV
+
+tvOS can clear app storage when it runs short of space, so a download on Apple TV is not guaranteed to stay. Download it again, or stream it instead.
 
 ### Still stuck?
 
-Open an issue on [GitHub](https://github.com/VortXTV/VortX/issues) with your device, the build version from Settings, and what you were doing.
+Open an [issue](https://github.com/VortXTV/VortX/issues) with your device, the version and build from Settings, what you were doing, and a diagnostic export you have checked for private details. Never post passwords, tokens, private source links, backup files or encryption keys.
