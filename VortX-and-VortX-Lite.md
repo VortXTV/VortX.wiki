@@ -1,28 +1,51 @@
 # VortX and VortX Lite
 
-The Apple TV release ships in two variants. Pick one. They are the same app otherwise, and your account, profiles, and settings are identical between them. You can move between them any time by installing the other IPA over the top.
+On Apple TV you can choose between two apps: **VortX** and **VortX Lite**. They look and work the same, use the same VortX account and show the same profiles. The difference is what they can play, plus the Top Shelf.
 
 | | **VortX** | **VortX Lite** |
 |---|---|---|
-| File | `VortX-tvOS-x.y.z.ipa` (~48 MB) | `VortX-tvOS-lite-x.y.z.ipa` (~31 MB) |
-| Torrents and magnets | Yes, via the built-in streaming server | No, cannot play them at all |
-| Built-in streaming server | Bundled and running | Not bundled |
-| Direct and debrid links (Real-Debrid, TorBox, Premiumize, usenet resolved to http) | Yes | Yes |
-| App size and launch | Larger | Smaller, starts faster |
-| Best for | Everyone who wants torrent support | Debrid-only users who never want a peer connection |
+| Download | `VortX-tvOS-v<version>-ci.ipa` | `VortX-tvOS-lite-v<version>-ci.ipa` |
+| Needs | tvOS 18 or later | tvOS 18 or later |
+| Direct links and debrid sources | Yes | Yes |
+| Built-in streaming server | Yes | No |
+| Torrents and magnet links | Yes | No |
+| Usenet through your own news servers | Yes | No |
+| Continue Watching on the Apple TV Top Shelf | Yes | No |
+| Direct Links Only | A switch in Settings | Always on |
+| Player engine choice, including AetherEngine | Yes | Yes |
 
-VortX is the complete app, with the built-in streaming server that plays torrents. VortX Lite omits the embedded server, for debrid-only and direct-only setups.
+For version 0.5.7 the files are `VortX-tvOS-v0.5.7-ci.ipa` and `VortX-tvOS-lite-v0.5.7-ci.ipa`. The two downloads are about the same size.
+
+## Which one should I pick?
+
+- **Pick VortX** if you want torrents, usenet from your own news servers, or your Continue Watching on the Top Shelf. This is the right choice for most people.
+- **Pick VortX Lite** if you only play direct links and debrid sources, and you would rather the app could never open a peer-to-peer connection.
+
+Not sure? Pick VortX. You can turn torrents off in it at any time with **Direct Links Only**.
 
 ## Why VortX Lite exists
 
-When you play a torrent your device joins a peer-to-peer swarm, and your IP is visible to everyone in it. Debrid and direct links are ordinary HTTPS downloads with none of that exposure. If you only ever stream through a debrid service, VortX Lite removes the torrent engine entirely, so there is no way to accidentally start a peer connection, and the app is smaller and starts faster.
+When you play a torrent, your Apple TV joins a swarm of other peers, and they can see your IP address. Direct links and debrid sources are ordinary HTTPS downloads and do not join a swarm. VortX Lite leaves out the built-in streaming server completely, so it cannot start a torrent even by accident.
 
-## You do not need VortX Lite to get that safety
+## You can get the same effect in VortX
 
-VortX has a **Direct Links Only** switch in Settings that hides every torrent and magnet source and keeps the engine off. VortX Lite is simply that choice made permanent, for people who would rather the capability not be present at all.
+VortX has a **Direct Links Only** switch in Settings. It hides torrent and magnet sources and turns torrent streaming off. VortX Lite is the same choice made permanent, for people who would rather the feature not be there at all.
 
-## iPhone and iPad
+A direct link does not by itself guarantee privacy, availability or permission to watch the content.
 
-There is one iOS IPA, and it covers both iPhone and iPad. The VortX and VortX Lite split is an Apple TV thing only.
+## Switching between them
 
-Head to **[Installing](Installing)** to set it up.
+VortX and VortX Lite are separate apps on your Apple TV. Installing one does not replace or update the other.
+
+- Everything in your VortX account, such as profiles, library, watch progress and synced settings, shows up in either app after you sign in.
+- Settings kept only on the device, and sign-ins for local things such as network shares, do not move across.
+- To update, install the newer version of the same app you already have. See **[Installing](Installing#updating)**.
+
+## iPhone, iPad, Mac and Android
+
+The VortX and VortX Lite choice is for Apple TV only.
+
+- **iPhone and iPad** use one app, and **Mac** uses one app. Both include the built-in streaming server and have the **Direct Links Only** switch in Settings.
+- **Android** has two builds that differ in the player they use, the mpv build and the Media3 build. See **[Installing on Android](Installing-on-Android)**.
+
+Ready to install? Head to **[Installing on iPhone, iPad and Apple TV](Installing)**.
