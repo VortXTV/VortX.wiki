@@ -2,7 +2,7 @@
 
 ### Why are the iPhone, iPad and Apple TV apps unsigned?
 
-VortX is not on the App Store, so the IPAs are published unsigned and you sign them yourself with a sideloading tool. Nothing runs under anyone else's signature. The Mac app has an ad hoc signature and is not notarized, and the Android APKs are signed with the VortX release key. See **[Installing](Installing)**, **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
+VortX is not on the App Store, so the IPAs are published unsigned and you sign them yourself with a sideloading tool. Nothing runs under anyone else's signature. The Mac app has an ad hoc signature and is not notarized, and the Android APKs are signed by VortX, so a newer release of the same build installs over the old one. See **[Installing](Installing)**, **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
 
 ### How do I know a download is the real one?
 
@@ -10,7 +10,7 @@ Download only from the [official releases page](https://github.com/VortXTV/VortX
 
 ### Is all of VortX open source?
 
-The app code in the [public repository](https://github.com/VortXTV/VortX) is licensed under GPL-3.0. The playback engine that ships in the release packages is not part of the public repository and has its own terms, so you cannot rebuild a complete package from the public repository alone. See **[Building from Source](Building-from-Source)**.
+The app code in the [public repository](https://github.com/VortXTV/VortX) is licensed under GPL-3.0. The VortX engine (accounts, sync, add-ons and streaming) that ships in the release packages is not part of the public repository and has its own terms, so you cannot rebuild a complete package from the public repository alone. See **[Building from Source](Building-from-Source)**.
 
 ### What does VortX connect to?
 
@@ -18,7 +18,7 @@ The VortX account and catalog services, the add-ons and services you set up, and
 
 ### Is my account data private?
 
-Your VortX account data, such as profiles, settings and watch progress, is synced as an end-to-end-encrypted account document. Treat backup files and exported diagnostics as private, and never post passwords, tokens, private source links, backup files or encryption keys in a public issue.
+Your VortX account data, such as profiles, settings and watch progress, is synced with end-to-end encryption. Treat backup files and exported diagnostics as private, and never post passwords, tokens, private source links, backup files or encryption keys in a public issue.
 
 ### Does it come with content?
 

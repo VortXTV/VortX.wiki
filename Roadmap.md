@@ -15,7 +15,7 @@ Items are grouped by area. Within each group they are listed roughly in the orde
 
 ## Player, sound and picture
 
-- Player upgrades on every device: see the time remaining or when a title ends, an optional clock, press and hold to speed up, swipe for brightness and volume on touch screens, and scroll to seek with a mouse or trackpad.
+- Player upgrades on every device: switch between total time, time remaining and when a title ends (Apple devices already show the end time), an optional clock, press and hold to speed up, brightness and volume swipes on iPhone and iPad (Android phones already have them), and scroll to seek with a mouse or trackpad.
 - Better sound and picture: dialogue boost and night mode saved per profile, centre and bass controls, volume boost, audio delay remembered for each headphone or speaker, sound format controls for receivers, and automatic anime upscaling when it helps.
 - Faster, steadier starts: the quickest working copy wins, other copies of the same release are tried first if one stalls, and the next episode can be ready before you get there.
 - Play protected streams whose keys come from your add-ons.
@@ -73,7 +73,7 @@ VortX 0.5.7 brought, among other things:
 - Subtitles from your subtitle add-ons in the built-in players, lined up with what is playing.
 - Keyboard shortcuts in the player, and Normal, Dialogue and Night audio presets.
 - Google Cast on iPhone and iPad, and for compatible sources on Android.
-- Play Download on title pages, offline resume, and a downloads folder of your choice on Mac.
+- Play downloaded on title pages, offline resume, and a downloads folder of your choice on Mac.
 - Playback queues and saved playlists that sync with your profile.
 - Surprise me, a richer Quick View, Library genre filters, source filters and nested Collections.
 - Tools on the profile picker for backups, repairs, restores and diagnostics.

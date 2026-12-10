@@ -40,7 +40,7 @@ The first time, use **System Settings > Privacy & Security > Open Anyway**, or t
 ### Torrents do not play at all
 
 - On **VortX Lite**, or with **Direct Links Only** turned on, torrents are off by design. Direct links and debrid sources still play.
-- On Apple TV, there is no force quit. Use **Restart App** in Settings to restart VortX and its built-in streaming server, then open VortX again from the Home Screen.
+- On Apple TV, use **Restart App** in Settings, which closes VortX and its built-in streaming server cleanly, then open VortX again from the Home Screen. You can also close it from the app switcher.
 
 ### HDR or Dolby Vision does not show up on Apple TV
 

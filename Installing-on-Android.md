@@ -19,7 +19,7 @@ There are two builds. They differ in the player they use.
 
 The release also has an `.aab` file. That is for app stores, and you cannot install it directly.
 
-Both builds are the same app on your device, so you have one or the other installed, not both. The APKs are signed with the VortX release key, and each release lists SHA-256 checksums so you can check that your download matches what was published.
+Both builds are the same app on your device, so you have one or the other installed, not both. The APKs are signed by VortX, so a newer release of the same build installs over the old one, and each release lists SHA-256 checksums so you can check that your download matches what was published.
 
 ## Install on a phone or tablet
 
@@ -44,7 +44,7 @@ Android TV has no touch screen, so you bring the APK over in one of these ways.
 
 **A downloader app.** Install a downloader app on the TV from its app store, the kind that fetches a file from a web address. Then either:
 
-- enter **`dl.vortx.tv`**, which downloads an APK from the latest stable release. It does not let you choose the build, so if you want a particular one, use the next option instead; or
+- enter **`dl.vortx.tv`**, a shortcut that downloads the mpv build. It can point to an older release than the newest one and does not let you choose the build, so for a particular release or build use the next option instead; or
 - on a phone or computer, open the [latest release](https://github.com/VortXTV/VortX/releases/latest), copy the download link of the APK you want, and enter that link in the downloader app.
 
 When the download finishes, open it and install, allowing installs from the downloader app when asked.

@@ -1,6 +1,6 @@
 # Features
 
-This page describes VortX 0.5.7. Apple TV, iPhone, iPad and Mac are native SwiftUI apps, and the Android app is native for phones, tablets and Android TV. All of them run on the VortX engine and share your VortX account. Where a feature is limited to certain devices, it says so.
+This page describes VortX 0.5.7. VortX has native apps made for Apple TV, iPhone, iPad and Mac, and for Android phones, tablets and TVs. All of them run on the VortX engine and share your VortX account. Where a feature is limited to certain devices, it says so.
 
 What you see can depend on your device, its operating system, the player engine, the source and your TV or speakers. The Android app is newer than the Apple apps, so some features reach it later. For release-by-release detail, see the [releases page](https://github.com/VortXTV/VortX/releases).
 
@@ -30,7 +30,7 @@ The screenshots show the Apple TV app. Some screens look a little different in n
 - **Series open ready to play.** Resume or Play jumps to the right episode, and the episode list opens on the right season.
 - **Watched controls** for an episode, a season or a whole series, and progress markers on episodes you have started.
 - **Add to Library** from any title page.
-- **Play Download.** If you have downloaded a movie or episode, play it from its title page, even offline.
+- **Play downloaded.** If you have downloaded a movie or episode, play it from its title page, even offline.
 
 ## Sources
 
@@ -77,7 +77,7 @@ The screenshots show the Apple TV app. Some screens look a little different in n
 
 ![Profiles](https://raw.githubusercontent.com/VortXTV/VortX/main/docs/screenshots/profiles.png)
 
-- **A free VortX account** keeps your profiles, settings and watch progress in step on every device, end-to-end encrypted. Settings that only make sense on one device, and sign-ins for local things such as network shares, stay on that device.
+- **A VortX account** keeps your profiles, settings and watch progress in step on every device, end-to-end encrypted. Settings that only make sense on one device, and sign-ins for local things such as network shares, stay on that device.
 - **Profiles for everyone**, each with its own name, avatar, look, watch history and Continue Watching, an optional PIN, and kids profiles.
 - **QR sign-in** on Apple TV and Android TV: scan a code with your phone instead of typing with the remote.
 - **Trakt and SIMKL**, kept separate from your VortX account.

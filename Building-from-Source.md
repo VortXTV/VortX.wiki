@@ -4,7 +4,7 @@ The build guide lives in the repository: **[Build and source boundaries](https:/
 
 ## What the public code covers
 
-The [public repository](https://github.com/VortXTV/VortX) holds the app code for Apple TV, iPhone, iPad, Mac and Android, the browser client, documentation and tests. The playback engine that ships in the release packages is not part of the public repository, so **a complete shipping build is not possible from a public clone alone**.
+The [public repository](https://github.com/VortXTV/VortX) holds the app code for Apple TV, iPhone, iPad, Mac and Android, the browser client, documentation and tests. The VortX engine (accounts, sync, add-ons and streaming) that ships in the release packages is not part of the public repository, so **a complete shipping build is not possible from a public clone alone**.
 
 If you just want to use VortX, install the official packages instead: **[iPhone, iPad and Apple TV](Installing)**, **[Mac](Install-on-Mac)** or **[Android](Installing-on-Android)**.
 
