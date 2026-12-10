@@ -1,41 +1,46 @@
 # Install on Mac
 
-The Mac app ships as a `.dmg` attached to the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. Unlike the iPhone, iPad, and Apple TV builds, it needs no Apple ID and no re-signing, and it never expires. You just clear Apple's one-time download quarantine.
+The Mac app comes as a `.dmg` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. It runs on Macs with Apple silicon and macOS 14 or later. Unlike the iPhone, iPad and Apple TV apps, you do not need to sign it yourself or use an Apple ID, and it does not expire.
 
-## Is it safe? Why the warning?
+> **Installing on something else?** See **[Installing on iPhone, iPad and Apple TV](Installing)** or **[Installing on Android](Installing-on-Android)**.
 
-VortX is open-source and handed out here on GitHub, not through the Mac App Store, and it is not yet signed with an Apple Developer ID (that needs a paid Apple Developer account, which is on the roadmap). The app is **ad-hoc signed**, so the first time you open it macOS shows:
+## Why macOS shows a warning
 
-> **"VortX" Not Opened. Apple could not verify "VortX" is free of malware that may harm your Mac or compromise your privacy.**
+VortX is handed out here on GitHub, not through the Mac App Store. The Mac app has an ad hoc signature and is not notarized by Apple, so the first time you open it, macOS says it could not verify the app. That means Apple does not know who signed it.
 
-That means *Apple does not know who signed it*, not that something is wrong. Every line of code is in [the repository](https://github.com/VortXTV/VortX), the build is produced by the public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows) so you can read exactly what goes into it, and you can [build it yourself](Building-from-Source). Each release lists SHA-256 checksums so you can confirm your download matches what was published.
+Each release lists SHA-256 checksums and a CI provenance file that records the source and the build run behind each package, so you can check that your download matches what was published.
 
 ## Steps
 
-1. Download `VortX-macOS-x.y.z.dmg` from the [latest release](https://github.com/VortXTV/VortX/releases/latest).
-2. Open the `.dmg` and drag **VortX** into your **Applications** folder. Run it from Applications, not from inside the mounted disk image.
-3. Clear the quarantine, one of two ways:
+1. Download `VortX-macOS-v<version>-ci.dmg` from the [latest release](https://github.com/VortXTV/VortX/releases/latest). For 0.5.7 that is `VortX-macOS-v0.5.7-ci.dmg`.
+2. Open the `.dmg` and drag **VortX** into your **Applications** folder. Run the copy in Applications, not the one inside the disk image.
+3. Open VortX. If macOS blocks it, use one of these two ways:
 
-   **Option A, System Settings** (the built-in way on macOS Ventura and later, and the only way on macOS 15 Sequoia, where Apple removed the old right-click then Open shortcut):
-   - Double-click VortX once so the "could not verify" warning appears, then click **Done** (not Move to Trash).
-   - Open **System Settings**, go to **Privacy & Security**, scroll to the bottom, and click **Open Anyway** next to the VortX message.
-   - Confirm with Touch ID or your password. VortX launches.
+   **Option A, System Settings**
+   - Open VortX once so the warning appears, then click **Done**.
+   - Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to the message about VortX.
+   - Confirm with Touch ID or your password. VortX opens.
 
-   **Option B, Terminal** (works on every macOS version, and is fastest):
-   ```
+   **Option B, Terminal**
+   ```sh
    xattr -dr com.apple.quarantine /Applications/VortX.app
    ```
-   Then open VortX normally.
+   Then open VortX as usual. Only run this for the official VortX app you downloaded on purpose. It clears the download flag on that copy. It does not notarize the app or prove that it is safe.
 
-4. After that first launch it opens like any other app, every time.
+4. From then on, VortX opens like any other app.
+
+There is no need to turn off any macOS security settings to run VortX, so please do not.
 
 ## Updating
 
-Download the new release's `.dmg`, drag the app over the old one in Applications, and clear the quarantine again. Your sign-in, profiles, and settings stay.
+Download the new `.dmg` and replace the app in Applications. You may need **Open Anyway** or the Terminal command again for the new copy.
 
-## Notes
+After an update, macOS may ask whether VortX can use the items it saved in your Keychain, because the new copy carries a new ad hoc signature. Allow a prompt you expect that names VortX. If the prompts keep coming back or access is denied, report it with your version and build. Do not delete Keychain items to make the prompt go away.
 
-- **Torrents work on the Mac** too: it bundles the streaming server. If you only use debrid or direct links, turn on **Direct Links Only** in Settings.
-- Once VortX has an Apple Developer ID, the Mac build will be **notarized** and this warning goes away.
+## Good to know
 
-Installing on an Apple phone, tablet, or TV instead? See **[Installing on iPhone, iPad, and Apple TV](Installing)**. On Android? See **[Installing on Android](Installing-on-Android)**.
+- **Torrents work on the Mac.** The Mac app includes the built-in streaming server. If you only use direct links and debrid, turn on **Direct Links Only** in Settings.
+- **Choose where downloads go.** You can save new downloads to a folder of your choice, including one on a connected drive.
+- **AetherEngine** is one of the player engines you can choose on a Mac with macOS 15 or later.
+
+Something not working? See **[Troubleshooting](Troubleshooting)**.

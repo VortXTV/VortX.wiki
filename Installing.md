@@ -1,66 +1,67 @@
-# Installing on iPhone, iPad, and Apple TV
+# Installing on iPhone, iPad and Apple TV
 
-> **On a Mac or an Android device?** They install differently. The Mac uses a `.dmg` (no re-signing or expiry), and Android uses an APK. See **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
+> **On a Mac or an Android device?** They install differently. See **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
 
-The IPAs are attached to the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. They are unsigned because VortX is open-source and distributed outside the App Store with no Apple Developer ID yet, so you re-sign them yourself with one of the methods below. None require a jailbreak. Any warning you see while sideloading means Apple does not recognize the signature, not that something is wrong: the code is all in [the repo](https://github.com/VortXTV/VortX) and built by a public [GitHub Actions workflow](https://github.com/VortXTV/VortX/tree/main/.github/workflows).
+VortX for iPhone, iPad and Apple TV comes as an `.ipa` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. VortX is not on the App Store, so the IPA is unsigned and you sign it yourself with a sideloading tool. No jailbreak is needed.
 
-Grab the IPA you need:
+Download only from the [official releases page](https://github.com/VortXTV/VortX/releases). If you want a particular beta, open that release's own page and use the files listed there.
 
-- **Apple TV:** choose **VortX** (`VortX-tvOS-x.y.z.ipa`, torrents included) or the smaller **VortX Lite** (`VortX-tvOS-lite-x.y.z.ipa`, debrid and direct links only). See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
-- **iPhone and iPad:** the single iOS IPA covers both.
+## 1. Pick your file
 
-## The trade-off to understand first
-
-Apple only runs apps signed by a valid identity, and what you sign with decides how long the install lasts:
-
-| You sign with | Install lasts | Cost |
+| Device | File | Needs |
 |---|---|---|
-| A free Apple ID | 7 days, then re-sign | Free |
-| A paid Apple Developer account | 1 year | $99 / year |
-| A signing service (Signulous and similar) | 1 year | ~$20 / year per device |
+| iPhone and iPad | `VortX-iOS-v<version>-ci.ipa` | iOS or iPadOS 16 or later |
+| Apple TV, VortX | `VortX-tvOS-v<version>-ci.ipa` | tvOS 18 or later |
+| Apple TV, VortX Lite | `VortX-tvOS-lite-v<version>-ci.ipa` | tvOS 18 or later |
 
-Re-signing never loses your settings or sign-in; only the signature expires.
+For example, for 0.5.7 the iPhone and iPad file is `VortX-iOS-v0.5.7-ci.ipa`. One IPA covers both iPhone and iPad. Not sure which Apple TV app you want? See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
 
-## Method 1: Signulous (easiest, works for all three devices)
+## 2. Know how long an install lasts
 
-1. Go to [signulous.com](https://www.signulous.com), buy a device registration, and follow their steps to register your iPhone, iPad, or Apple TV (for Apple TV they walk you through finding its UDID).
-2. Wait for the registration to process (usually under an hour).
-3. Open their upload page, upload the VortX IPA, and it appears in your library.
-4. On the device, open the install link they give you and install. On Apple TV this happens over the browser flow they provide.
-5. Signed for a year. When a new version ships, upload the new IPA and install over the top.
+Apple only runs apps signed by an identity it trusts, and what you sign with decides how long the install lasts.
 
-## Method 2: Sideloadly (free, all three devices)
+| You sign with | The install lasts |
+|---|---|
+| A free Apple ID | 7 days, then you sign it again |
+| A paid Apple Developer account | 1 year |
+| A signing service | Depends on the service |
 
-1. Download [Sideloadly](https://sideloadly.io) on a Mac or Windows PC.
-2. **iPhone or iPad:** connect over USB (or enable Wi-Fi sync in Finder/iTunes first and do it wirelessly).
-3. **Apple TV:** keep it on the same network. It appears as a network device. On newer tvOS you may need to pair first: on the Apple TV open Settings, Remotes and Devices, Remote App and Devices, and keep that screen open while Sideloadly connects.
-4. Drag the IPA into Sideloadly, enter your Apple ID (a throwaway is fine and keeps your main account clean), and press Start.
-5. **iPhone and iPad, first time only:** Settings, General, VPN and Device Management, tap your Apple ID, Trust.
-6. A free Apple ID runs 7 days; re-run Sideloadly to re-sign. A paid developer account runs a year.
+## 3. Sign and install
 
-## Method 3: AltStore or SideStore (free, iPhone and iPad only, auto re-sign)
+Common tools include [Sideloadly](https://sideloadly.io/), [AltStore](https://altstore.io/), [SideStore](https://sidestore.io/) and signing services such as [Signulous](https://www.signulous.com/). They are independent services, not part of VortX. Which devices they support, how often they need renewing and their terms all vary, so follow each tool's current instructions.
 
-1. Install [AltStore](https://altstore.io) (needs AltServer on a computer on your network) or [SideStore](https://sidestore.io) (no computer needed after setup).
-2. Add the IPA through the app.
-3. These re-sign automatically in the background, so the 7-day limit takes care of itself as long as the device sees the server periodically.
-4. Neither supports Apple TV.
+The steps are much the same with any of them:
 
-## Method 4: Xcode (free, for developers, all devices)
+1. Download the IPA for your device.
+2. Add the IPA to your signing tool and sign it with your Apple ID, developer account or signing service.
+3. Install it on your device, following the tool's steps for pairing and trusting the device.
+4. On iPhone and iPad, the first time you use a free Apple ID you may need to trust it: **Settings > General > VPN & Device Management**, tap your Apple ID, then **Trust**.
+5. Open VortX.
 
-1. On a Mac with Xcode, open Window, Devices and Simulators. Connect iPhone or iPad over USB; pair the Apple TV over the network (it shows under Discovered with a pairing code).
-2. Drag the IPA onto the device, or re-sign with your personal team first using [ios-app-signer](https://dantheman827.github.io/ios-app-signer/) if Xcode refuses the unsigned IPA.
-3. Free Apple ID signs 7 days, paid developer account a year.
+### Updates through AltStore or SideStore
+
+On iPhone and iPad, you can add the VortX source to AltStore or SideStore:
+
+```
+https://vortx.tv/altstore.json
+```
+
+VortX then shows an update button in AltStore or SideStore when a new release is out. AltStore and SideStore do not install apps on Apple TV.
 
 ## After installing
 
-Sign in with your own account and add your own add-ons. Nothing is bundled. Each release also lists SHA-256 checksums next to the assets, so you can confirm the file you downloaded matches what was published.
+- Open Settings in VortX and check that the version and build match the release you downloaded.
+- Sign in with your VortX account, or set up on the device, then add your add-ons and services. VortX comes with no content.
+- Each release lists SHA-256 checksums and a CI provenance file, so you can check that your download matches what was published.
 
 ## Updating
 
-Install the new version's IPA over the old one with the **same method and the same Apple ID**; your sign-in, profiles, and settings carry over.
+- **Install the new IPA over the old one**, using the same app (VortX or VortX Lite) and the same signing identity, meaning the same tool and the same Apple ID.
+- **Do not delete the app just to update.** Deleting it removes anything kept only on the device.
+- If the app still opens, export a backup first from **Settings > Backup & Restore**.
+- Signing with a different identity can make iOS or tvOS treat VortX as a different app, or stop it from reaching data it saved before, such as saved sign-ins. No signing method promises that everything kept on the device survives a change of identity. Your VortX account data syncs back once you sign in.
+- VortX and VortX Lite are separate apps, so installing one does not update the other.
 
-> **Heads up:** some signing services and sideload flows cache by version. If a new build does not seem to take, delete the app first and reinstall, then confirm the version shown in Settings.
-
-If you switch signing identities, iOS treats it as a different app and you start fresh. You can move between VortX and VortX Lite the same way.
+If an update does not seem to take, check the version in Settings, then see **[Troubleshooting](Troubleshooting)** before deleting anything.
 
 Something not working? See **[Troubleshooting](Troubleshooting)**.
