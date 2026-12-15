@@ -1,6 +1,10 @@
 # Features
 
-This page describes VortX 0.5.7. VortX has native apps made for Apple TV, iPhone, iPad and Mac, and for Android phones, tablets and TVs. All of them run on the VortX engine and share your VortX account. Where a feature is limited to certain devices, it says so.
+**[New in Build 306](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2)** · [Watch Party](Watch-Party) · [Chat & host controls](https://vortx.tv/docs/party-chat) · [Next episode](https://vortx.tv/docs/next-episode) · [Source badges](https://vortx.tv/docs/source-badges)
+
+[Explore the guide by task](Guide) or [ask the community](https://discord.gg/p4cyzFYfNm).
+
+VortX has native apps made for Apple TV, iPhone, iPad and Mac, and for Android phones, tablets and TVs. All of them run on the VortX engine and share your VortX account. Where a feature is limited to certain devices, it says so.
 
 What you see can depend on your device, its operating system, the player engine, the source and your TV or speakers. The Android app is newer than the Apple apps, so some features reach it later. For release-by-release detail, see the [releases page](https://github.com/VortXTV/VortX/releases).
 

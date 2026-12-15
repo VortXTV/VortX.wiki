@@ -1,8 +1,12 @@
 # Installing on Android
 
+**Beta 2 · Build 306** · [Full APK with mpv and Media3](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-0.5.8-full-mpv-universal.apk) · [Play APK with Media3](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-0.5.8-play-media3-universal.apk)
+
+[TV & mobile setup](https://vortx.tv/docs/android) · [Discord](https://discord.gg/p4cyzFYfNm)
+
 > **On an Apple device?** iPhone, iPad and Apple TV install from an `.ipa`, and the Mac installs from a `.dmg`. See **[Installing on iPhone, iPad and Apple TV](Installing)** and **[Install on Mac](Install-on-Mac)**.
 
-VortX for Android comes as an `.apk` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. It needs Android 8.0 or later. Each APK includes the phone, tablet and Android TV versions of the app, so the same file works on all of them. There is nothing to re-sign and nothing expires: you install it once and later versions update in place.
+VortX for Android comes as an `.apk` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. It needs Android 8.0 or later. Each APK includes the phone, tablet and Android TV versions of the app, so the same file works on all of them. VortX signs the APKs. Keep the same edition for updates.
 
 The Android app is newer than the Apple apps, so some features and polish reach it later. If something is off, export a diagnostic log from Settings and [open an issue](https://github.com/VortXTV/VortX/issues).
 
@@ -44,7 +48,7 @@ Android TV has no touch screen, so you bring the APK over in one of these ways.
 
 **A downloader app.** Install a downloader app on the TV from its app store, the kind that fetches a file from a web address. Then either:
 
-- enter **`dl.vortx.tv`**, a shortcut that downloads the mpv build. It can point to an older release than the newest one and does not let you choose the build, so for a particular release or build use the next option instead; or
+- open [dl.vortx.tv](https://dl.vortx.tv/) to download the Full APK, or
 - on a phone or computer, open the [latest release](https://github.com/VortXTV/VortX/releases/latest), copy the download link of the APK you want, and enter that link in the downloader app.
 
 When the download finishes, open it and install, allowing installs from the downloader app when asked.

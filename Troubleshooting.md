@@ -1,5 +1,9 @@
 # Troubleshooting
 
+**[Fix playback and sync](https://vortx.tv/docs/troubleshooting)** · [Top Shelf](https://vortx.tv/docs/top-shelf) · [Party chat](https://vortx.tv/docs/party-chat) · [Ask on Discord](https://discord.gg/p4cyzFYfNm)
+
+Include your device, version, build number and the last step that worked. [Remove private details](https://vortx.tv/docs/support) before sharing a screenshot.
+
 Before you try anything drastic, one rule: **do not delete the app, reset your account, clear the app's storage or remove Keychain items just to get past an error.** That can lose data kept only on the device, and a recovery tool cannot bring back a key that is already gone. Export a diagnostic log first. The repository's [Help and diagnostics](https://github.com/VortXTV/VortX/blob/main/docs/SUPPORT.md) guide explains how on each device.
 
 ### A new version does not seem to install

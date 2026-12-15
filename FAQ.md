@@ -1,5 +1,13 @@
 # FAQ
 
+### How do I start a Watch Party?
+
+Choose an adult profile, sign in and open **Watch Party → Start a party**. Share the invitation privately. [Watch Party and chat](Watch-Party) covers TV pairing and host controls.
+
+### Where can I find a guide or ask a question?
+
+[Search the guide](https://vortx.tv/docs/) or use **/vix ask** on [Discord](https://discord.gg/p4cyzFYfNm). Include your device and the task. Keep codes, private links and backups off public channels.
+
 ### Why are the iPhone, iPad and Apple TV apps unsigned?
 
 VortX is not on the App Store, so the IPAs are published unsigned and you sign them yourself with a sideloading tool. Nothing runs under anyone else's signature. The Mac app has an ad hoc signature and is not notarized, and the Android APKs are signed by VortX, so a newer release of the same build installs over the old one. See **[Installing](Installing)**, **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.

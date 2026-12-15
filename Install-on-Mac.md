@@ -1,5 +1,7 @@
 # Install on Mac
 
+[Mac setup](https://vortx.tv/docs/mac) · [Update an existing copy](https://vortx.tv/docs/updates) · [Discord](https://discord.gg/p4cyzFYfNm)
+
 The Mac app comes as a `.dmg` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. It runs on Macs with Apple silicon and macOS 14 or later. Unlike the iPhone, iPad and Apple TV apps, you do not need to sign it yourself or use an Apple ID, and it does not expire.
 
 > **Installing on something else?** See **[Installing on iPhone, iPad and Apple TV](Installing)** or **[Installing on Android](Installing-on-Android)**.
@@ -12,7 +14,7 @@ Each release lists SHA-256 checksums and a CI provenance file that records the s
 
 ## Steps
 
-1. Download `VortX-macOS-v<version>-ci.dmg` from the [latest release](https://github.com/VortXTV/VortX/releases/latest). For 0.5.7 that is `VortX-macOS-v0.5.7-ci.dmg`.
+1. Download the [Beta 2 DMG](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-macOS-v0.5.8-beta.2-ci.dmg) for Apple silicon, or choose another build from [Releases](https://github.com/VortXTV/VortX/releases).
 2. Open the `.dmg` and drag **VortX** into your **Applications** folder. Run the copy in Applications, not the one inside the disk image.
 3. Open VortX. If macOS blocks it, use one of these two ways:
 
