@@ -1,4 +1,4 @@
-[![VortX](https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx.svg)](Home)
+[![VortX](https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx-vix.svg)](Home)
 
 **[Beta 2 · Build 306](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2)**
 

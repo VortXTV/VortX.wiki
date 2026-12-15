@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/VortXTV/VortX"><img src="https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx.svg" width="100%" alt="VortX"></a>
+  <a href="https://github.com/VortXTV/VortX"><img src="https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx-vix.svg" width="100%" alt="VortX"></a>
 </p>
 
 <p align="center">
