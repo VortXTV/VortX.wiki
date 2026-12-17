@@ -28,6 +28,9 @@ This beta also fixes a case where Next never opened the episode, makes Skip Intr
 
 ## Fixed
 
+- Pressing **Play Next** just as the countdown finished could throw away an already prepared video. Both actions now use the same pending switch when the episode and source still match.
+- Fixed a crash when opening the player on Apple TV. Profile loading does less work, and the original launch animation is back. The Home banner can appear as soon as your profile is ready, without moving down to another row.
+- The Home screen can recover when Continue Watching is still waiting for your profile settings. You no longer need to switch tabs to trigger another check.
 - Next could get stuck after a slow add-on missed a refresh. A partial reply could make VortX forget which release was playing. The current source now stays available for matching even if its row temporarily disappears.
 - A visible **Skip Intro** action could fail to seek. The player checks the current file’s latest timing when you press it. You can tap straight away. On iPhone, iPad and Mac, the whole rounded button accepts a press, including the space around the label. On Mac, the button stays in place as you move the pointer and the controls appear.
 - Finishing an older episode could remove a later, unfinished episode from Continue Watching.
@@ -38,6 +41,8 @@ This beta also fixes a case where Next never opened the episode, makes Skip Intr
 
 ## Changed
 
+- Selected tabs and primary actions such as **Play** and **Skip Intro** have a stronger profile-colour fill. Source rows, episode cards and player controls have more contrast against bright scenes. On iPhone, the source menus and Download use one glass background.
+- Source progress updates separately from the scrolling list, reducing the work needed as results arrive.
 - The player spreads the controls across the available width. Compact layouts use icons so longer labels and extra party controls have room.
 - Menus, buttons and panels use lighter glass with a small shadow. Party chat takes its stronger tint from the profile colour. The message field, Send and chat controls have a little more contrast.
 - Source results can appear before optional badges finish loading. Background results have to match the current choice before they can affect automatic playback.
@@ -49,7 +54,9 @@ This beta also fixes a case where Next never opened the episode, makes Skip Intr
 
 **Using a phone.** Open Watch Party on the TV and use the phone pairing option. Approve the phone for the access you want. If it says **Chat only**, that phone can send messages. Controlling the player requires the host’s approval. Available audio and subtitle choices depend on the current player and file.
 
-If the phone sleeps or loses its connection, return to the same page. It can recover an approved session while the party is still open. A phone browser can suspend its network connection when locked. VortX checks what happened to a pending player command before offering another action, so reconnecting should not repeat a skip or seek.
+If the phone sleeps, unlock it and return to the same tab. VortX reconnects to the approved room and checks what happened to an interrupted command. The phone clears visible messages and drafts on lock. If you see **delivery unconfirmed**, check the conversation before sending again. VortX won’t resend the message for you.
+
+On a private phone, select **Recover chat if this tab reloads** when pairing. This optional setting can restore chat once within an hour, while the room is open and your approval still applies. It requires browser storage. Messages, drafts and playback controls are excluded. Scan again to restore controls or if recovery is unavailable.
 
 You can close the chat sidebar without leaving the party. Its controls appear during a party. You can also turn Watch Party off in Settings.
 
@@ -126,7 +133,7 @@ Use the **Full tvOS** app. Put VortX in the first row of the Apple TV Home Scree
 
 PIN-protected profiles stay hidden unless you also choose **Show** for **Show this profile on the TV Home screen**. Anyone at the TV can then see that shelf without entering the PIN.
 
-The app now checks the shared storage available to the signed app and extension. When artwork is missing, the shelf can fall back to another image. If only the logo appears, check the status next to the refresh action. A signing service must keep the extension and give it and the app access to the same App Group. Some signing setups do not do that. Lite does not include the extension.
+**Known issue.** Top Shelf can still be blank after a restart or sync, even when VortX has titles to show. We’ve reproduced this on Apple TV Full. Some signing services also change how the extension shares data with the app. Playback inside VortX works independently. Lite has no Top Shelf extension.
 
 ## Live TV
 
@@ -159,6 +166,10 @@ The app now checks the shared storage available to the signed app and extension.
 - An eligible viewer on Apple TV can choose whether to remember a paired Nextcloud connection and revoke it later. By default the connection lasts for the session.
 
 ## Downloads
+
+**Repair a local Usenet download.** Where the repair option is available on Mac, iPhone, iPad and Android, choose the damaged MP4 or MKV at its original length. Supply the original video’s SHA-256 and matching PAR2 files. A supported file picker accepts up to 32 files from one set, totalling up to 512 MiB. Include the recovery volumes if the index alone has no repair data.
+
+Repair requires a verified opening and confirmed missing parts. Keep the app open with at least twice the video’s size free. Your saved storage limit applies (2 GiB by default, up to 16 GiB). VortX checks the repaired file before offering it for export. Cancelling or losing access leaves the original in place. Files inside split archives are unsupported.
 
 **Android peer downloads.** If you paused a download or it stopped with an error, choose the same episode and source, then choose Check and resume. The app checks your profile, file and saved bytes before contacting peers. On this device, the main account’s owner and shared adult profiles can also do this after reopening VortX when the app saved a checkpoint. Opening the app alone won’t restart the transfer. If the file or profile changed, Start over makes a new copy and leaves the old one in Downloads.
 
