@@ -102,6 +102,8 @@ You can close the chat sidebar without leaving the party. Its controls appear du
 
 Pressing Next early still works. If the opening has not arrived, playback can take longer. A slow service, an expired link or a release that has no matching next episode can still make a difference.
 
+**Mac test report** — Automatic Next failed after a long pause, and the error message was hard to read over the video. If this happens, open the next episode and select a source manually. We’re investigating why the automatic search found no match.
+
 ## Sources
 
 - **Android.** Leaving the source list as soon as a playable match arrives no longer turns a late result into a failed request.
