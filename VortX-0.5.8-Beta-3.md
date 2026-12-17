@@ -9,44 +9,67 @@
 
 **For Apple TV, iPhone, iPad, Mac and Android phones, tablets and TVs.** The release notes and source archives appear first. The Apple and Android packages appear under **Assets** as each platform finishes its checks. If your file is missing, keep your current version until it appears.
 
-VortX can now start loading the next episode **with six minutes left**. On compatible sources it reads the beginning of the video while you finish watching, so the player has something ready when you press **Next**.
-
-This beta also fixes a case where Next never opened the episode, makes Skip Intro respond to the current episode’s timing, and gives the controls more room on smaller screens.
+Here’s what changed since Build 306. Start with [the new features](#new) or jump to [device requirements](#install).
 
 **Android remains a technical preview.** The two Android editions use different players. The browser and separate desktop player follow their own release schedules.
 
 ### Jump to a section
 
-[New](#new) · [Fixed](#fixed) · [Changed](#changed) · [Watch Party](#watch-party) · [Next episode](#next-episode) · [Sources](#sources) · [Player](#player) · [Subtitles and sound](#subtitles-and-sound) · [Home and Library](#home-and-library) · [Live TV](#live-tv) · [Settings and profiles](#settings-and-profiles) · [Add-ons and Usenet](#add-ons-and-usenet) · [Media servers and shared folders](#media-servers-and-shared-folders) · [Downloads](#downloads) · [Accounts and backups](#accounts-and-backups) · [Casting](#casting) · [Privacy and shared devices](#privacy-and-shared-devices) · [Features in testing](#features-in-testing) · [Performance](#performance) · [For contributors](#for-contributors) · [What to test](#what-to-test) · [Install](#install)
+[New](#new) · [Changed](#changed) · [Fixed](#fixed) · [Watch Party](#watch-party) · [Next episode](#next-episode) · [Sources](#sources) · [Player](#player) · [Subtitles and sound](#subtitles-and-sound) · [Home and Library](#home-and-library) · [Live TV](#live-tv) · [Settings and profiles](#settings-and-profiles) · [Add-ons and Usenet](#add-ons-and-usenet) · [Media servers and shared folders](#media-servers-and-shared-folders) · [Downloads](#downloads) · [Accounts and backups](#accounts-and-backups) · [Casting](#casting) · [Privacy and shared devices](#privacy-and-shared-devices) · [Features in testing](#features-in-testing) · [Performance](#performance) · [For contributors](#for-contributors) · [What to test](#what-to-test) · [Install](#install)
 
 ## New
 
-- **Get the next episode ready.** VortX can prepare one matching video ahead of time. Both a manual Next and automatic advance can reuse the opening.
-- **Control the TV from a paired phone.** A host who approves phone controls can use the phone to see the current playback state and choose from the tracks offered by a compatible TV. Chat-only guests stay in chat.
-- **Keep the right version of a film.** When a server offers several cuts, the version you chose matters for playback, progress and downloads. Offline saving requires permission and a single original file.
-- **Recover an interrupted peer download on Android.** Choose the same source and confirm it again. VortX can reuse the part already saved if it can verify the file.
-
-## Fixed
-
-- Pressing **Play Next** just as the countdown finished could throw away an already prepared video. Both actions now use the same pending switch when the episode and source still match.
-- Fixed a crash when opening the player on Apple TV. Profile loading does less work, and the original launch animation is back. The Home banner can appear as soon as your profile is ready, without moving down to another row.
-- The Home screen can recover when Continue Watching is still waiting for your profile settings. You no longer need to switch tabs to trigger another check.
-- Next could get stuck after a slow add-on missed a refresh. A partial reply could make VortX forget which release was playing. The current source now stays available for matching even if its row temporarily disappears.
-- A visible **Skip Intro** action could fail to seek. The player checks the current file’s latest timing when you press it. You can tap straight away. On iPhone, iPad and Mac, the whole rounded button accepts a press, including the space around the label. On Mac, the button stays in place as you move the pointer and the controls appear.
-- Finishing an older episode could remove a later, unfinished episode from Continue Watching.
-- A late subtitle download, cancelled track change or failed file switch could leave captions from the wrong selection.
-- A failed catalogue could hide useful rows. Retry the failed request while keeping the rest of the screen.
-- Apple TV could lose a Top Shelf title when its artwork disappeared. Eligible titles can use replacement artwork.
-- A phone waiting for the TV to answer could lose its chat when a track choice expired. That request can now expire on its own.
+- **Preload the next video.** With six minutes left, VortX can start reading the next episode while the current one plays. Both **Play Next** and autoplay can use that head start.
+- **Recover phone chat after a reload.** On a private phone, opt in when pairing. You can recover chat once within an hour if the room is still open and your approval is valid. Pair again for TV controls.
+- **Change TV tracks from your phone.** An approved Watch Party remote can show which audio and subtitle tracks are playing and switch between the choices the TV offers.
+- **Show two subtitle tracks on Apple TV.** Open **Subtitles → Second subtitle** on a compatible player with two selectable tracks. Your first choice stays in place.
+- **Use Picture in Picture with Aether** on iPhone, iPad and Apple TV when the device and video support it.
+- **Browse more of your cloud library.** Open folders inside Premiumize or load older Real-Debrid transfers on Apple and Android. If a page fails, retry it without losing the files already on screen.
+- **Use a full PAR2 recovery set.** On supported Apple and Android devices, select up to 32 matching files for one damaged MP4 or MKV. VortX verifies the repaired copy before export. See [Downloads](#downloads) for limits.
+- **Resume an Android peer download.** Select the same episode and source, then choose **Check and resume**. When a saved checkpoint is available, this can work even after reopening VortX.
+- **Take captions offline on Android.** Save a supported text subtitle alongside a verified original from your media server and reopen them together.
+- **Reduce Jellyfin bandwidth on Android.** During eligible playback in Media3 on your Android device, choose **More → Lower bandwidth** to request a 4 Mbps target. Your server must allow conversion.
+- **Choose how long Nextcloud stays connected on Apple TV.** The linked owner can remember a phone-approved connection and revoke it later. The default is still one session.
+- **Read multilingual SAMI subtitles on Android.** Pick a language when the file separates its text into supported language tracks.
 
 ## Changed
 
-- Selected tabs and primary actions such as **Play** and **Skip Intro** have a stronger profile-colour fill. Source rows, episode cards and player controls have more contrast against bright scenes. On iPhone, the source menus and Download use one glass background.
-- Source progress updates separately from the scrolling list, reducing the work needed as results arrive.
-- The player spreads the controls across the available width. Compact layouts use icons so longer labels and extra party controls have room.
-- Menus, buttons and panels use lighter glass with a small shadow. Party chat takes its stronger tint from the profile colour. The message field, Send and chat controls have a little more contrast.
-- Source results can appear before optional badges finish loading. Background results have to match the current choice before they can affect automatic playback.
-- The player keeps startup separate from later buffering. This helps distinguish a slow opening from a pause halfway through a video when you report an issue.
+- **Play, Resume, Watch and Skip** have stronger fills in your profile colour. Selected tabs stand out even over bright artwork.
+- **Player controls** spread across the screen with Play in the centre. Compact layouts use icons and move extra actions into More.
+- **The Mac player** gives each button its own glass background and shadow. The large rectangle behind the lower controls is gone.
+- **The timeline** is brighter and easier to follow over the picture. On Apple devices, scrubbing through a gap in a preview sheet finds the nearest valid thumbnail.
+- **Episode cards and Up Next** have a darker, frosted surface behind the text. Source rows and filters also have more contrast.
+- **Party chat** uses your profile colour. The message field, Send and the other controls have a stronger tint than the panel.
+- **Source lists** can show playable results before optional badges finish loading. Progress updates separately so there’s less work to do while scrolling.
+- **Source matching** now checks the episode and release against the actual filename when available. Conflicting episode or quality information can send you back to the picker.
+- **Repeated skips** add up while the picture catches up. Cast controls also remember the last jump you requested.
+- **Google Cast** can display the series, season and episode on iPhone, iPad and Android. Specials keep season zero.
+- **Automatic subtitle selection** considers the audio language, default track and accessibility labels. On supported players, subtitles can move clear of visible controls.
+- **Apple TV profiles** do less work before you can choose a viewer. The normal launch animation is back.
+- **Home** reuses artwork and watch-history matches when updating large libraries. Server titles can appear while their posters load.
+- **Usenet on Apple devices** gives slow local server checks a shared 1.5-second window at startup. Two installations of the same add-on can keep different server choices.
+- **Playback diagnostics** distinguish waiting for the first picture from buffering later in the video.
+
+## Fixed
+
+- **Apple TV playback** could crash as soon as you pressed Play. Playback now starts on the TV that hit this crash.
+- **Play Next at the end of the countdown** could discard a prepared episode and start a second search. A tap and autoplay now share one switch when the episode and source match.
+- **Next** could stall after a slow add-on reply. A partial refresh could also make it forget which release you were watching.
+- **Skip Intro** could be visible and ignore a press. It now uses the current episode’s timing, including when a recap changes where the intro ends.
+- **Skip on Mac, iPhone and iPad** now responds across the entire button. On Mac it stays in place as the pointer brings the controls back.
+- **Scenes during the credits** could be cut short by automatic skipping or completion. VortX now lets marked scenes play.
+- **Continue Watching** could wait indefinitely for account settings until you switched tabs. Home now checks again when the profile is ready.
+- **The Apple TV Home banner** could stay blank until you moved down to another row.
+- **Finishing an older episode** could remove a later, unfinished one from Continue Watching.
+- **A failed catalogue** could hide working rows. You can now retry just the failed request.
+- **Late subtitles** from an earlier episode or an abandoned source change could replace your current selection.
+- **Phone chat** could disconnect when an audio or subtitle request timed out. That request now expires separately.
+- **Quality, Player, Audio and Download on iPhone** could show a second glass border. Each menu now has one background.
+- **Live TV** could remember a channel you backed out of before playback began. The last station now changes when playback starts.
+- **Casting to a different device** could leave an earlier video request pending. Switching to an audio-only speaker now cancels an unsent video request.
+- **Android playback progress** could jump forward after a rewind when an old Cast update arrived late.
+- **Apple Stremio imports** could run out of time behind another backup. A saved connection can retry a pending import without signing in again.
+- **Apple TV Full** could drop a Top Shelf title when its artwork disappeared. Eligible titles can now use replacement artwork. [The separate blank shelf after restart or sync remains under investigation.](#home-and-library)
 
 ## Watch Party
 
@@ -100,6 +123,7 @@ A marked scene inside the credits interrupts automatic skipping and completion. 
 
 ### Picture and controls
 
+- On compatible iPhone, iPad and Apple TV devices, Aether can use Picture in Picture when the current video supports it.
 - Apple devices find the nearest preview more quickly when you scrub through a gap in a thumbnail sheet. Invalid times no longer jump to the first thumbnail or interrupt playback.
 - Apple players keep small, valid colour thumbnails on the timeline and skip extra image checks on larger frames.
 - On Apple and Android, rapid forward and rewind presses add up even while the picture catches up. Cast controls also keep track of the last jump you requested.
@@ -158,6 +182,7 @@ PIN-protected profiles stay hidden unless you also choose **Show** for **Show th
 
 ## Media servers and shared folders
 
+- During eligible playback in Media3 on Android, choose **More → Lower bandwidth** to ask Jellyfin to convert the selected version. Your server must allow conversion. The option is unavailable in mpv and while casting. The target is 4 Mbps with H.264 and AAC and up to two audio channels. This can reduce picture and sound quality. Choose **Keep original** to leave playback unchanged.
 - VortX uses Jellyfin’s current library routes and can fall back to the older routes when the server needs them.
 - On Apple and Android devices you can browse server titles on Home while posters load. Turn off **Look up server posters on Home** in Media Servers to keep the titles without those lookups. A title that looks like a private filename or credential can appear as its IMDb ID.
 - VortX can look beyond the first page of episodes on Plex, Emby and Jellyfin. Very large or slow libraries still have a request limit.
