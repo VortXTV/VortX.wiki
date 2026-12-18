@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2"><img src="https://img.shields.io/badge/Download-Beta%202-d66a0b?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=28212e" alt="Download VortX Beta 2"></a>
+  <a href="https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3"><img src="https://img.shields.io/badge/Download-Beta%203-d66a0b?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=28212e" alt="Download VortX Beta 3"></a>
   <a href="https://vortx.tv/docs/"><img src="https://img.shields.io/badge/VortX-Guide-007e83?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white&amp;labelColor=182c39" alt="Search the VortX guide"></a>
   <a href="https://discord.gg/p4cyzFYfNm"><img src="https://img.shields.io/badge/Join-Discord-5865f2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=282549" alt="Join VortX on Discord"></a>
 </p>
@@ -19,21 +19,21 @@
   <a href="https://github.com/VortXTV/VortX/graphs/contributors"><img src="https://img.shields.io/github/contributors/VortXTV/VortX?label=Contributors&amp;style=flat-square&amp;labelColor=262433&amp;color=4479c7" alt="GitHub contributors"></a>
 </p>
 
-# VortX 0.5.8 Beta 2 · Build 306
+# VortX 0.5.8 Beta 3 · Build 307
 
-[See what changed](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2) or jump straight to [Watch Party](Watch-Party) and [phone chat](https://vortx.tv/docs/party-chat). VortX plays media you can access through your own sources. It includes no films, series or subscriptions.
+[See what changed](VortX-0.5.8-Beta-3) or jump straight to [Watch Party](Watch-Party) and [phone chat](https://vortx.tv/docs/party-chat). VortX plays media you can access through your own sources. It includes no films, series or subscriptions.
 
 ## Which download do I need?
 
-| Device | Build 306 | Setup |
+| Device | Build 307 | Setup |
 | --- | --- | --- |
-| Apple TV · tvOS 18+ | [Full IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-v0.5.8-beta.2-ci.ipa) · [Lite IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-lite-v0.5.8-beta.2-ci.ipa) | [Which edition?](https://vortx.tv/docs/apple-tv) |
-| iPhone & iPad · iOS or iPadOS 16+ | [IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa) · [AltStore source](https://vortx.tv/altstore.json) | [Install or refresh](https://vortx.tv/docs/iphone-ipad) |
-| Apple silicon Mac · macOS 14+ | [DMG](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-macOS-v0.5.8-beta.2-ci.dmg) | [Install on Mac](https://vortx.tv/docs/mac) |
-| Android phones, tablets & TV · Android 8+ | [Full APK](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-0.5.8-full-mpv-universal.apk) · [Play APK](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-0.5.8-play-media3-universal.apk) | [Choose a player](https://vortx.tv/docs/android) |
+| Apple TV · tvOS 18+ | [Full IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-v0.5.8-beta.3-ci.ipa) · [Lite IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-lite-v0.5.8-beta.3-ci.ipa) | [Which edition?](https://vortx.tv/docs/apple-tv) |
+| iPhone & iPad · iOS or iPadOS 16+ | [IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-iOS-v0.5.8-beta.3-ci.ipa) · [AltStore source](https://vortx.tv/altstore.json) | [Install or refresh](https://vortx.tv/docs/iphone-ipad) |
+| Apple silicon Mac · macOS 14+ | [DMG](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-macOS-v0.5.8-beta.3-ci.dmg) | [Install on Mac](https://vortx.tv/docs/mac) |
+| Android phones, tablets & TV · Android 8+ | [Full APK](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-0.5.8-full-mpv-universal.apk) · [Play APK](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-0.5.8-play-media3-universal.apk) | [Choose a player](https://vortx.tv/docs/android) |
 | Browser | [Open the web player](https://web.vortx.tv/) | [Playback limits](https://vortx.tv/docs/web) |
 
-**[Join the VortX Discord](https://discord.gg/p4cyzFYfNm)** · [Search the guide](https://vortx.tv/docs/) · [All releases](https://github.com/VortXTV/VortX/releases) · [Check your download](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/SHA256SUMS.txt)
+**[Join the VortX Discord](https://discord.gg/p4cyzFYfNm)** · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573) · [Search the guide](https://vortx.tv/docs/) · [All releases](https://github.com/VortXTV/VortX/releases) · [Check your download](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/SHA256SUMS.txt)
 
 You’ll need to sign the iPhone, iPad and Apple TV apps. The Mac app is ad hoc signed. The Android apps are signed technical previews. On Android TV, [dl.vortx.tv](https://dl.vortx.tv/) downloads the Full APK. [Back up first](https://vortx.tv/docs/backups) and keep the same edition and signing identity for an update.
 

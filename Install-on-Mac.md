@@ -2,7 +2,7 @@
 
 [Mac setup](https://vortx.tv/docs/mac) · [Update an existing copy](https://vortx.tv/docs/updates) · [Discord](https://discord.gg/p4cyzFYfNm)
 
-The Mac app comes as a `.dmg` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. It runs on Macs with Apple silicon and macOS 14 or later. Unlike the iPhone, iPad and Apple TV apps, you do not need to sign it yourself or use an Apple ID, and it does not expire.
+The Mac app comes as a `.dmg` file on the **[Build 307 release](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3)**. It runs on Macs with Apple silicon and macOS 14 or later. Unlike the iPhone, iPad and Apple TV apps, you do not need to sign it yourself or use an Apple ID, and it does not expire.
 
 > **Installing on something else?** See **[Installing on iPhone, iPad and Apple TV](Installing)** or **[Installing on Android](Installing-on-Android)**.
 
@@ -14,8 +14,8 @@ Each release lists SHA-256 checksums and a CI provenance file that records the s
 
 ## Steps
 
-1. Download the [Beta 2 DMG](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-macOS-v0.5.8-beta.2-ci.dmg) for Apple silicon, or choose another build from [Releases](https://github.com/VortXTV/VortX/releases).
-2. Open the `.dmg` and drag **VortX** into your **Applications** folder. Run the copy in Applications, not the one inside the disk image.
+1. Download the [Beta 3 DMG](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-macOS-v0.5.8-beta.3-ci.dmg) for Apple silicon, or choose another build from [Releases](https://github.com/VortXTV/VortX/releases).
+2. Compare the DMG’s SHA-256 with the entry in [SHA256SUMS.txt](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/SHA256SUMS.txt) for this build. Stop if the values differ or if macOS reports malware or a damaged app. Open the verified `.dmg` and drag **VortX** into your **Applications** folder. Run the copy in Applications, not the one inside the disk image.
 3. Open VortX. If macOS blocks it, use one of these two ways:
 
    **Option A, System Settings**

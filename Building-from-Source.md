@@ -2,7 +2,7 @@
 
 ## Contributor engine kit
 
-[Request access in discussion #335](https://github.com/orgs/VortXTV/discussions/335). Describe the platform and the change you want to test. Once approved, use the matching **0.5.8 Beta 2 · Build 306** kit and follow its setup instructions. Keep kit files out of commits and issue attachments. The kit provides a limited environment for contributions. Production credentials and private source stay separate.
+[Request access in discussion #335](https://github.com/orgs/VortXTV/discussions/335). Describe the platform and the change you want to test. Once approved, use the kit for the app revision in your invitation and follow its setup instructions. Keep kit files out of commits and issue attachments. The kit provides a limited environment for contributions. Production credentials and private source stay separate.
 
 Questions about a contribution are welcome on [Discord](https://discord.gg/p4cyzFYfNm).
 

@@ -14,7 +14,7 @@ On Apple TV you can choose between two apps: **VortX** and **VortX Lite**. They 
 | Direct Links Only | A switch in Settings | Always on |
 | Player engine choice, including AetherEngine | Yes | Yes |
 
-For Beta 2, download the [Full IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-v0.5.8-beta.2-ci.ipa) or [Lite IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-lite-v0.5.8-beta.2-ci.ipa). If you want [Top Shelf](https://vortx.tv/docs/top-shelf), use Full. The signer must keep the extension and sign both targets with access to the same App Group.
+For Beta 3, download the [Full IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-v0.5.8-beta.3-ci.ipa) or [Lite IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-lite-v0.5.8-beta.3-ci.ipa). If you want [Top Shelf](https://vortx.tv/docs/top-shelf), use Full. The signer must keep the extension and sign both targets with access to the same App Group.
 
 ## Which one should I pick?
 

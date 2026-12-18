@@ -1,12 +1,12 @@
 # Installing on iPhone, iPad and Apple TV
 
-**Beta 2 · Build 306** · [iOS IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-iOS-v0.5.8-beta.2-ci.ipa) · [tvOS Full](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-v0.5.8-beta.2-ci.ipa) · [tvOS Lite](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.2/VortX-tvOS-lite-v0.5.8-beta.2-ci.ipa)
+**Beta 3 · Build 307** · [iOS IPA](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-iOS-v0.5.8-beta.3-ci.ipa) · [tvOS Full](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-v0.5.8-beta.3-ci.ipa) · [tvOS Lite](https://github.com/VortXTV/VortX/releases/download/v0.5.8-beta.3/VortX-tvOS-lite-v0.5.8-beta.3-ci.ipa)
 
 [Install on iPhone & iPad](https://vortx.tv/docs/iphone-ipad) · [Apple TV setup](https://vortx.tv/docs/apple-tv) · [Top Shelf and signing](https://vortx.tv/docs/top-shelf) · [Discord](https://discord.gg/p4cyzFYfNm)
 
 > **On a Mac or an Android device?** They install differently. See **[Install on Mac](Install-on-Mac)** and **[Installing on Android](Installing-on-Android)**.
 
-VortX for iPhone, iPad and Apple TV comes as an `.ipa` file on the **[latest release](https://github.com/VortXTV/VortX/releases/latest)**. VortX is not on the App Store, so the IPA is unsigned and you sign it yourself with a sideloading tool. No jailbreak is needed.
+VortX for iPhone, iPad and Apple TV comes as an `.ipa` file on the **[Build 307 release](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3)**. VortX is not on the App Store, so the IPA is unsigned and you sign it yourself with a sideloading tool. No jailbreak is needed.
 
 Download only from the [official releases page](https://github.com/VortXTV/VortX/releases). If you want a particular beta, open that release's own page and use the files listed there.
 
@@ -18,7 +18,7 @@ Download only from the [official releases page](https://github.com/VortXTV/VortX
 | Apple TV, VortX | `VortX-tvOS-v<version>-ci.ipa` | tvOS 18 or later |
 | Apple TV, VortX Lite | `VortX-tvOS-lite-v<version>-ci.ipa` | tvOS 18 or later |
 
-For Beta 2, the iPhone and iPad file is `VortX-iOS-v0.5.8-beta.2-ci.ipa`. One IPA covers both iPhone and iPad. Not sure which Apple TV app you want? See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
+For Beta 3, the iPhone and iPad file is `VortX-iOS-v0.5.8-beta.3-ci.ipa`. One IPA covers both iPhone and iPad. Not sure which Apple TV app you want? See **[VortX and VortX Lite](VortX-and-VortX-Lite)**.
 
 ## 2. Know how long an install lasts
 

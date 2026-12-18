@@ -1,4 +1,4 @@
-[Check the available builds on GitHub](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) · [All versions](Changelog)
+[Download Build 307 on GitHub](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) · [All versions](Changelog)
 
 **[Join the VortX Discord](https://discord.gg/p4cyzFYfNm)** · [Read the guide](https://vortx.tv/docs/) · [Get help](https://github.com/VortXTV/VortX/blob/v0.5.8-beta.3/docs/SUPPORT.md)
 
@@ -7,7 +7,7 @@
 <!-- vortx-distribution: incremental-beta -->
 <!-- vortx-build: 307 -->
 
-**For Apple TV, iPhone, iPad, Mac and Android phones, tablets and TVs.** The release notes and source archives appear first. The Apple and Android packages appear under **Assets** as each platform finishes its checks. If your file is missing, keep your current version until it appears.
+**For Apple TV, iPhone, iPad, Mac and Android phones, tablets and TVs.** Download the Apple and Android packages under **Assets**.
 
 Here’s what changed since Build 306. Start with [the new features](#new) or jump to [device requirements](#install).
 
@@ -15,7 +15,7 @@ Here’s what changed since Build 306. Start with [the new features](#new) or ju
 
 ### Jump to a section
 
-[New](#new) · [Changed](#changed) · [Fixed](#fixed) · [Watch Party](#watch-party) · [Next episode](#next-episode) · [Sources](#sources) · [Player](#player) · [Subtitles and sound](#subtitles-and-sound) · [Home and Library](#home-and-library) · [Live TV](#live-tv) · [Settings and profiles](#settings-and-profiles) · [Add-ons and Usenet](#add-ons-and-usenet) · [Media servers and shared folders](#media-servers-and-shared-folders) · [Downloads](#downloads) · [Accounts and backups](#accounts-and-backups) · [Casting](#casting) · [Privacy and shared devices](#privacy-and-shared-devices) · [Features in testing](#features-in-testing) · [Performance](#performance) · [For contributors](#for-contributors) · [What to test](#what-to-test) · [Install](#install)
+[New](#new) · [Changed](#changed) · [Fixed](#fixed) · [Watch Party](#watch-party) · [Next episode](#next-episode) · [Sources](#sources) · [Player](#player) · [Subtitles and sound](#subtitles-and-sound) · [Home and Library](#home-and-library) · [Live TV](#live-tv) · [Settings and profiles](#settings-and-profiles) · [Add-ons and Usenet](#add-ons-and-usenet) · [Media servers and shared folders](#media-servers-and-shared-folders) · [Downloads](#downloads) · [Accounts and backups](#accounts-and-backups) · [Casting](#casting) · [Privacy and shared devices](#privacy-and-shared-devices) · [Features in testing](#features-in-testing) · [Performance](#performance) · [For contributors](#for-contributors) · [Known Issues](#known-issues) · [What to test](#what-to-test) · [Install](#install)
 
 ## New
 
@@ -249,6 +249,13 @@ These figures describe the test setup. The device, provider, file and player all
 
 The guide covers local builds with the compiled contributor kit, what to include in a report and how to submit a change. Always use the kit listed for the revision you are building.
 
+## Known Issues
+
+Check [#known-issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573) for the current list, workarounds and updates on fixes. [Join the VortX Discord](https://discord.gg/p4cyzFYfNm) if you’re new.
+
+- **Mac** — [Automatic Next](#next-episode) can fail after a long pause. The error message can be hard to read over video.
+- **Apple TV Full** — [Top Shelf](#home-and-library) can stay blank after a restart or sync.
+
 ## What to test
 
 - **Watching a series.** Let one episode advance on its own and try Next manually on another. If there is a pause or a different release opens, tell us the device, player, episode and approximate wait.
@@ -272,3 +279,13 @@ Download the file for your device from **Assets**. Keep the same edition and sig
 | Android Play | `VortX-0.5.8-play-media3-universal.apk` | Android 8 or later. Uses Media3. |
 
 The Android App Bundle is for distribution. To install directly, choose an APK. The GitHub source archives are for developers.
+
+### Opening VortX on macOS
+
+Check the DMG’s SHA-256 against `SHA256SUMS.txt` under **Assets**. If it matches, drag VortX to **Applications** and try opening it. Stop if macOS reports malware or a damaged app.
+
+If macOS blocks the official copy after you’ve verified it, go to **System Settings > Privacy & Security > Open Anyway**. You can also clear the download flag on that copy in Terminal.
+
+```sh
+xattr -dr com.apple.quarantine /Applications/VortX.app
+```

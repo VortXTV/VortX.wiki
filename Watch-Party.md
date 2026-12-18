@@ -1,4 +1,4 @@
-# Watch Party · Build 306
+# Watch Party · Build 307
 
 [Watch Party guide](https://vortx.tv/docs/watch-party) · [Phone controls](https://vortx.tv/docs/party-chat) · [Get help](https://discord.gg/p4cyzFYfNm)
 
@@ -48,6 +48,6 @@ The host must approve **Chat & controls** on the device hosting the room. If you
 
 ## Reconnect after locking your phone
 
-Return to the same browser tab while the room is active. A sleeping browser may suspend its connection. If it does not reconnect, pair again from the player.
+Return to the same browser tab while the room is active. A sleeping browser may suspend its connection. On a private phone, select **Recover chat if this tab reloads** when pairing. You can recover chat once within an hour if the room is open, browser storage is available and your approval is still valid. Pair again for TV controls or if recovery is unavailable.
 
 **Disconnect phone** removes that phone. **Mute and clear chat** clears the chat and disconnects paired phones. If you just need the picture back, hide the sidebar instead.

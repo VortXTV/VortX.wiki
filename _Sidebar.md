@@ -1,6 +1,8 @@
 [![VortX](https://raw.githubusercontent.com/VortXTV/.github/main/profile/vortx-vix.svg)](Home)
 
-**[Beta 2 · Build 306](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2)**
+**[Beta 3 · Build 307](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3)**
+
+[Full release notes](VortX-0.5.8-Beta-3) · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573)
 
 [Download](Home#which-download-do-i-need) · [Discord](https://discord.gg/p4cyzFYfNm)
 

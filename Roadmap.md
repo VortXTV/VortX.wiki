@@ -8,6 +8,11 @@ The repository roadmap tracks work in progress. For features you can try now, se
 
 ## Recently shipped
 
+**[0.5.8 Beta 3 · Build 307](VortX-0.5.8-Beta-3)**
+
+- [Play Next and autoplay](https://vortx.tv/docs/next-episode/) can both use the next video prepared during playback.
+- [Phone chat](https://vortx.tv/docs/party-chat/) can recover after a reload when you opt in while pairing.
+
 **[0.5.8 Beta 2 · Build 306](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2)**
 
 - [Watch Party](Watch-Party) with a [phone companion](https://vortx.tv/docs/party-chat) for chat and host controls.

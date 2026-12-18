@@ -1,6 +1,6 @@
 # Features
 
-**[New in Build 306](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.2)** · [Watch Party](Watch-Party) · [Chat & host controls](https://vortx.tv/docs/party-chat) · [Next episode](https://vortx.tv/docs/next-episode) · [Source badges](https://vortx.tv/docs/source-badges)
+**[New in Build 307](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3)** · [Watch Party](Watch-Party) · [Chat & host controls](https://vortx.tv/docs/party-chat) · [Next episode](https://vortx.tv/docs/next-episode) · [Source badges](https://vortx.tv/docs/source-badges)
 
 [Explore the guide by task](Guide) or [ask the community](https://discord.gg/p4cyzFYfNm).
 
