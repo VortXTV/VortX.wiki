@@ -2,7 +2,7 @@
 
 ## [0.5.8 Beta 3 · Build 307](VortX-0.5.8-Beta-3)
 
-VortX can prepare the next episode with six minutes left on supported files. This update fixes missed Skip Intro presses and a crash on Apple TV when starting playback.
+VortX can prepare the next episode with six minutes left on supported files. Skip Intro responds across the whole button, and playback controls have more room.
 
 [Download Build 307](https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.3) · [Full release notes](VortX-0.5.8-Beta-3) · [Known issues on Discord](https://discord.com/channels/1349583288917950494/1582443026368827573)
 
